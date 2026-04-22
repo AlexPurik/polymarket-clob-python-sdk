@@ -1,0 +1,10 @@
+# GetLastTradesPricesGetResponse
+
+
+## Fields
+
+| Field                                                                        | Type                                                                         | Required                                                                     | Description                                                                  | Example                                                                      |
+| ---------------------------------------------------------------------------- | ---------------------------------------------------------------------------- | ---------------------------------------------------------------------------- | ---------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| `token_id`                                                                   | *str*                                                                        | :heavy_check_mark:                                                           | Token ID (asset ID)                                                          | 0xabc123def456...                                                            |
+| `price`                                                                      | *str*                                                                        | :heavy_check_mark:                                                           | Last trade price                                                             | 0.45                                                                         |
+| `side`                                                                       | [models.GetLastTradesPricesGetSide](../models/getlasttradespricesgetside.md) | :heavy_check_mark:                                                           | Last trade side (BUY or SELL)                                                | BUY                                                                          |

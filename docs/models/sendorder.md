@@ -1,0 +1,11 @@
+# SendOrder
+
+
+## Fields
+
+| Field                                                                  | Type                                                                   | Required                                                               | Description                                                            | Example                                                                |
+| ---------------------------------------------------------------------- | ---------------------------------------------------------------------- | ---------------------------------------------------------------------- | ---------------------------------------------------------------------- | ---------------------------------------------------------------------- |
+| `order`                                                                | [models.Order](../models/order.md)                                     | :heavy_check_mark:                                                     | N/A                                                                    |                                                                        |
+| `owner`                                                                | *str*                                                                  | :heavy_check_mark:                                                     | UUID of the API key owner                                              | f4f247b7-4ac7-ff29-a152-04fda0a8755a                                   |
+| `order_type`                                                           | [Optional[models.SendOrderOrderType]](../models/sendorderordertype.md) | :heavy_minus_sign:                                                     | Time in force                                                          |                                                                        |
+| `defer_exec`                                                           | *Optional[bool]*                                                       | :heavy_minus_sign:                                                     | Whether to defer execution                                             |                                                                        |

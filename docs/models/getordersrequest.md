@@ -1,0 +1,11 @@
+# GetOrdersRequest
+
+
+## Fields
+
+| Field                                                              | Type                                                               | Required                                                           | Description                                                        | Example                                                            |
+| ------------------------------------------------------------------ | ------------------------------------------------------------------ | ------------------------------------------------------------------ | ------------------------------------------------------------------ | ------------------------------------------------------------------ |
+| `id`                                                               | *Optional[str]*                                                    | :heavy_minus_sign:                                                 | Order ID (hash) to filter by specific order                        | 0xabcdef1234567890abcdef1234567890abcdef12                         |
+| `market`                                                           | *Optional[str]*                                                    | :heavy_minus_sign:                                                 | Market (condition ID) to filter orders                             | 0x0000000000000000000000000000000000000000000000000000000000000001 |
+| `asset_id`                                                         | *Optional[str]*                                                    | :heavy_minus_sign:                                                 | Asset ID (token ID) to filter orders                               | 0xabc123def456...                                                  |
+| `next_cursor`                                                      | *Optional[str]*                                                    | :heavy_minus_sign:                                                 | Cursor for pagination (base64 encoded offset)                      | MA==                                                               |

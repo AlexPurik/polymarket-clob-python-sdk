@@ -1,0 +1,11 @@
+# OrdersResponse
+
+
+## Fields
+
+| Field                                                                    | Type                                                                     | Required                                                                 | Description                                                              | Example                                                                  |
+| ------------------------------------------------------------------------ | ------------------------------------------------------------------------ | ------------------------------------------------------------------------ | ------------------------------------------------------------------------ | ------------------------------------------------------------------------ |
+| `limit`                                                                  | *int*                                                                    | :heavy_check_mark:                                                       | Maximum number of results per page                                       | 100                                                                      |
+| `next_cursor`                                                            | *str*                                                                    | :heavy_check_mark:                                                       | Cursor for pagination (base64 encoded offset). Empty if no more results. | MTAw                                                                     |
+| `count`                                                                  | *int*                                                                    | :heavy_check_mark:                                                       | Number of orders in this response                                        | 2                                                                        |
+| `data`                                                                   | List[[models.OpenOrder](../models/openorder.md)]                         | :heavy_check_mark:                                                       | Array of open orders                                                     |                                                                          |

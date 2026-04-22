@@ -1,0 +1,2758 @@
+lockVersion: 2.0.0
+id: 9b5b81ea-6414-472d-9d0e-1395069c9399
+management:
+  docChecksum: 449fbfdd56d09bfc14579ae219ba80a4
+  docVersion: 1.0.0
+  speakeasyVersion: 1.761.9
+  generationVersion: 2.881.4
+  releaseVersion: 0.0.1
+  configChecksum: 9913a1b9b0ae68f3d659a68155633e96
+persistentEdits:
+  generation_id: 76dffe12-45d2-4aef-afad-50b1199c1135
+  pristine_commit_hash: 33d7398417dcdcfd07dc4b0ee0d47d77a402c0a5
+  pristine_tree_hash: bcca5dc69b6cb80bac8ba250260926f9d462f283
+features:
+  python:
+    additionalDependencies: 1.0.0
+    constsAndDefaults: 1.0.7
+    core: 6.0.21
+    defaultEnabledRetries: 0.2.0
+    devContainers: 3.0.0
+    enumUnions: 0.1.1
+    envVarSecurityUsage: 0.3.2
+    flatRequests: 1.0.1
+    flattening: 3.1.1
+    globalSecurity: 3.0.7
+    globalSecurityCallbacks: 1.0.0
+    globalServerURLs: 3.2.1
+    methodArguments: 1.0.2
+    methodSecurity: 3.0.3
+    nullables: 1.0.2
+    responseFormat: 1.1.0
+    retries: 3.0.5
+    sdkHooks: 1.2.1
+trackedFiles:
+  .devcontainer/README.md:
+    id: b170c0f184ac
+    last_write_checksum: sha1:3c63dfd4dcea8df0d4add09e975a6887e6da4aab
+    pristine_git_object: 396929ab2e57cf09dd25ec83bd4496f733b95701
+  .devcontainer/devcontainer.json:
+    id: b34062a34eb1
+    last_write_checksum: sha1:94309e8c8eab5ab063986bf625f513a59825e947
+    pristine_git_object: 75edff51e68d2934c825764459ba3071044ce2ab
+  .devcontainer/setup.sh:
+    id: 5f1dfbfeb8eb
+    last_write_checksum: sha1:234faaf21a8a7028346590d1eb3fac0429f4991c
+    pristine_git_object: b39c28c38cf46135982ab5576b4723ea777bf510
+  .gitattributes:
+    id: 24139dae6567
+    last_write_checksum: sha1:53134de3ada576f37c22276901e1b5b6d85cd2da
+    pristine_git_object: 4d75d59008e4d8609876d263419a9dc56c8d6f3a
+  .vscode/settings.json:
+    id: 89aa447020cd
+    last_write_checksum: sha1:f84632c81029fcdda8c3b0c768d02b836fc80526
+    pristine_git_object: 8d79f0abb72526f1fb34a4c03e5bba612c6ba2ae
+  USAGE.md:
+    id: 3aed33ce6e6f
+    last_write_checksum: sha1:7e241c360bf2dda39ee04f3ae7f26d8a100e85c7
+    pristine_git_object: 35e915a0ff786a0e216469114805794eddaf16c3
+  docs/errors/errorresponse.md:
+    id: 910ef333346b
+    last_write_checksum: sha1:e14755eb20f831159a2cded3f8897a2b27d3ba2e
+    pristine_git_object: d1d478b7cdc14d25a5de183e38af56818e2cb0b3
+  docs/errors/heartbeaterrorresponse.md:
+    id: b2ca0e910948
+    last_write_checksum: sha1:dbc96815dbc2a3327f6e4cc56be5eadc65ec0bbc
+    pristine_git_object: 124b6ff94197ed7f512bffc53ed8ddf36233516e
+  docs/models/apikeyresponse.md:
+    id: 6e40fc1acd08
+    last_write_checksum: sha1:e8013305cb3d924d8304654bd5da12e7e6461265
+    pristine_git_object: dd5068cb7db462da1ff004569c8c18089f05ca0e
+  docs/models/apikeysresponse.md:
+    id: 11ab30f0c26b
+    last_write_checksum: sha1:566254aeaec8d6151383bd5f8171fa0a8c8685b3
+    pristine_git_object: 2c88f682682e9037cc3b119b1d9403f86b570537
+  docs/models/assetearning.md:
+    id: bd1973c7af55
+    last_write_checksum: sha1:b84ee6132a573b2f442e406182593b92d40d52fa
+    pristine_git_object: 56bdb02c2f0a667b1bffacc8c9c4f0101d2d454a
+  docs/models/balanceallowanceresponse.md:
+    id: cf9bf8063ea4
+    last_write_checksum: sha1:c34c641b5979a51ff87db6956c6bd2bbad0ab6d0
+    pristine_git_object: c4e546c71fa21fbf181ddeb5dfc54b17f2d29333
+  docs/models/batchpriceshistoryrequest.md:
+    id: 135d51fae2ff
+    last_write_checksum: sha1:d5d46e10099aaf68472637cfb4227f986849f1c8
+    pristine_git_object: 91045ab302eb15356b3c37a31db9b8e629d2396e
+  docs/models/batchpriceshistoryresponse.md:
+    id: 84b4fac2f6e5
+    last_write_checksum: sha1:ff2f7ce1b5b2ff40fc78c30782427078d5ef9b0e
+    pristine_git_object: 4ea63ea315eb9f891f50c71b503d6aa843557bb9
+  docs/models/bookrequest.md:
+    id: e9884d2d7238
+    last_write_checksum: sha1:a42a82af4ffda7c0061978351e77699504c6eb4e
+    pristine_git_object: d9754bd9b321de0b667c8a88a5d5b6e2ef10c0ef
+  docs/models/bookrequestside.md:
+    id: 66467557b375
+    last_write_checksum: sha1:8725ae3498ba9b42fd310e5b278478f769ee9be2
+    pristine_git_object: 0c581aa34c2c59caa6a2bd2678e499483fbd1d23
+  docs/models/builderapikeyresponse.md:
+    id: 7759ab63e8ba
+    last_write_checksum: sha1:e4d948eefba02fe66d2077104b127500cf05388b
+    pristine_git_object: 193cb94821bd003a027c49ff417998c8852eabce
+  docs/models/buildertrade.md:
+    id: c64e157254ad
+    last_write_checksum: sha1:9c378abd7ab2eec0bd0a948ac72a9041568ad0dc
+    pristine_git_object: f9de0eaa5282c7aafa76b2a3900a7427f0558847
+  docs/models/buildertradeside.md:
+    id: 50106bae0cae
+    last_write_checksum: sha1:ed3afc31622e1e0ba301f8c96d1d5a1326c92c1f
+    pristine_git_object: 3744f764f0ca65d5ca63cd4cf4cbbf66647c4f52
+  docs/models/buildertradesresponse.md:
+    id: a761acaaaffc
+    last_write_checksum: sha1:65c50718d96379db3a837ad882b82fa5dcb7e2d3
+    pristine_git_object: 46d6e7ec0ed9e0165e39bc41407a73c969e678e2
+  docs/models/cancelorderpayload.md:
+    id: c0b4b6ed44b3
+    last_write_checksum: sha1:d13e9c811fc938d48343bca58d54caf201bc0d34
+    pristine_git_object: 355b580e9659548e8c22e1e95cfcc218646a17c0
+  docs/models/cancelordersresponse.md:
+    id: b0ce8daee577
+    last_write_checksum: sha1:c49b53ae7ac96c15329b2178a859089332750c74
+    pristine_git_object: 9fe54b77b4b4bebe856398362e030fcffb678dab
+  docs/models/clobmarketdetails.md:
+    id: 0904d267bfd3
+    last_write_checksum: sha1:6e95bd386dd70e617972bd00f1a82f966cff183b
+    pristine_git_object: d03df766999fd42fbab36afb95e48032eb6f1b85
+  docs/models/clobtoken.md:
+    id: f87dc89f7bb9
+    last_write_checksum: sha1:2c6307bde3d7f41e7736dfb83d3e1e53017de7bb
+    pristine_git_object: b1e95f7673c5ab7d237ad4aa20fcf66c2c39caa9
+  docs/models/closedonlyresponse.md:
+    id: 9f3d5f9dc704
+    last_write_checksum: sha1:75efb97248ee097ca7b783b3ead5c7e6fbb40b07
+    pristine_git_object: 7fba9d249b96823a21930a2d024d9b65b222dd66
+  docs/models/createapikeysecurity.md:
+    id: 9ecb0c4ba4c3
+    last_write_checksum: sha1:eef184d9fb4c0f564b4c680e4146992eb271a90d
+    pristine_git_object: 440a61bbdf39add8be0dbdcb841ae7596c036507
+  docs/models/currentreward.md:
+    id: 6eb678b9cb93
+    last_write_checksum: sha1:d355005d468bb4d5f706a9ffd41ebbeaf920ff42
+    pristine_git_object: 39745700b9af0264ab43cb0a48799df23960415f
+  docs/models/currentrewardconfig.md:
+    id: e42ca250679d
+    last_write_checksum: sha1:adbcd16b2a8b70bef8e860e8cc18de2371f003c6
+    pristine_git_object: f4323f36ca8232282c28a5b8e318c4386dd39b89
+  docs/models/deriveapikeysecurity.md:
+    id: 87f85611f9ac
+    last_write_checksum: sha1:215e38241f2f5fcc0284d003e40b076458f41a94
+    pristine_git_object: 6b785e066a0a2b83df572ca79b042995c5b944d2
+  docs/models/dropnotificationsrequest.md:
+    id: cba68ed2e994
+    last_write_checksum: sha1:b786f548c6c1af01b8400cdf811b73ef8cc9a07b
+    pristine_git_object: 98093aab7077722080b956a29ead421d805a580e
+  docs/models/feedetails.md:
+    id: e68b022cf398
+    last_write_checksum: sha1:3c4ea94b91203bc26f5e1f3a62fabee515a6a7c3
+    pristine_git_object: 91afd07f26919869b2f31903aee6cc210bc0d6fc
+  docs/models/feerate.md:
+    id: 3150cde62440
+    last_write_checksum: sha1:05f7ab621b8d4ccac42024074341afca175b2ebb
+    pristine_git_object: 19bb9e8e7f2e9a504c1a4936d243f1a2dc3e27c7
+  docs/models/getapikeyssecurity.md:
+    id: baeb864e9ab1
+    last_write_checksum: sha1:8e8a11bdfa5799c1d3dc3b4d629a46c881a228b6
+    pristine_git_object: f1be8904ad667f3058e0fbbfe1e6686390258822
+  docs/models/getbalanceallowanceassettype.md:
+    id: 85aac87d4c15
+    last_write_checksum: sha1:be21a811bbefdcfc4aa23a8c0795c588a1d73123
+    pristine_git_object: c909b9d0c99bb62291b0acb42349fb0b0026030c
+  docs/models/getbalanceallowancerequest.md:
+    id: 63d477c4079e
+    last_write_checksum: sha1:54c0de573cd4b021e8028762c412aee02d3e7c98
+    pristine_git_object: 5eda0fd546312f3da6bee4770f9d853b21114db5
+  docs/models/getbalanceallowancesignaturetype.md:
+    id: 4ead63437836
+    last_write_checksum: sha1:fca8e625f959c66e771c34648c44c8f698cdc0f0
+    pristine_git_object: f7a3fd03dda16dbe12469324da5216983581c686
+  docs/models/getbookrequest.md:
+    id: 91f61311cb00
+    last_write_checksum: sha1:aaa1c07aa85d64148d1cd728517a58416d46731b
+    pristine_git_object: 61027d34eb4c3c919f9ba557d2edddfdd0b98aa6
+  docs/models/getbooksgetrequest.md:
+    id: 07477ac43554
+    last_write_checksum: sha1:685a34f81be4fcfc73a867e90dd214270b9066e7
+    pristine_git_object: b05cbb9f8b0ad7bf581ee9764b8ea4b7396600dc
+  docs/models/getbuildertradesrequest.md:
+    id: 4cc3d7b32e49
+    last_write_checksum: sha1:ccea2eda92f37e7213032cd0ad8709584320bfc8
+    pristine_git_object: 949a5766bd2d6c625cb974f0c4f7f581c5bee9be
+  docs/models/getclobmarketinforequest.md:
+    id: a9d921dc547a
+    last_write_checksum: sha1:97dc63e65d18d7fe741ad094df17617befeaf808
+    pristine_git_object: 6f97da75dcb320c2f3a7e468b1bbee36edf2fbf5
+  docs/models/getcurrentrebatedfeesrequest.md:
+    id: 031e15e5665f
+    last_write_checksum: sha1:75ce5a7b86682b2f66613b4e5cc1405f00b31b2f
+    pristine_git_object: bb92371de6a8ac4af80919224f57833e1983f27f
+  docs/models/getcurrentrewardsrequest.md:
+    id: 5fb79d55a1cb
+    last_write_checksum: sha1:1c72b4a742ad05478093873c90e159e193faa708
+    pristine_git_object: 9fbb8e73be2f1804d04bd613404a76e0b37d9630
+  docs/models/getearningsforuserfordayrequest.md:
+    id: 9fc0c03cdea4
+    last_write_checksum: sha1:27b6a6fddb7365759f487a49c7f7683cda11bd19
+    pristine_git_object: 634884a58009b99d2faccbeb12c5ebfb31396a0d
+  docs/models/getearningsforuserfordaysignaturetype.md:
+    id: 362e01b9090c
+    last_write_checksum: sha1:6a2e5736fb9e5b65239c9aaa79507b58590b595f
+    pristine_git_object: 9e26099de146c5f497159d595d02feb091a04071
+  docs/models/getfeeratebypathrequest.md:
+    id: 4c2d671ccfd6
+    last_write_checksum: sha1:d94bdbd48d1b0e8f52daaa8134496d3d28531703
+    pristine_git_object: 5440ffa790fafe85e7578735c352921bf9d8a6c7
+  docs/models/getfeeraterequest.md:
+    id: c10873269c77
+    last_write_checksum: sha1:7c985ee987b69acf9936fa3fee41d6470df0dfdc
+    pristine_git_object: ee3b875e33cfe32abf9bd8556ba099f4e41633dd
+  docs/models/getlasttradepricerequest.md:
+    id: 2d22f33aca54
+    last_write_checksum: sha1:4036a5a145e7c689844c2f89de11e60a5cc5c7e1
+    pristine_git_object: a7324cb34743d16b9ed4a003f2d7e20a7f140417
+  docs/models/getlasttradepriceresponse.md:
+    id: 87e70ea8abcc
+    last_write_checksum: sha1:a1a20e35e1910ada2776fc6454c2d526e9c0c00a
+    pristine_git_object: 03b5d693e6aebcb01aa37437c0d8130c7b151507
+  docs/models/getlasttradepriceside.md:
+    id: da029645f364
+    last_write_checksum: sha1:f757eb3b0fd00355d98a36e1ba05d6c6e367fbc6
+    pristine_git_object: d0fe3810730457124e432a7b09db17afac792644
+  docs/models/getlasttradespricesgetrequest.md:
+    id: 45a3def76b72
+    last_write_checksum: sha1:4b477bd04dc79ebd61dc98278c77011e7d19d149
+    pristine_git_object: 859df8382fb532a9ae37865859d048d19c8a6054
+  docs/models/getlasttradespricesgetresponse.md:
+    id: f4bed44b4e43
+    last_write_checksum: sha1:3c016adf946a3daae75997f31bd3a2aa71db8adc
+    pristine_git_object: 13a7782e6efba414307febdd247ad2eb0dcf17d6
+  docs/models/getlasttradespricesgetside.md:
+    id: 5d4938fbf176
+    last_write_checksum: sha1:c4b7a0c24b4b5f3af216b35b13de6536f8b031e4
+    pristine_git_object: 78d6ebef51ccdf758dd4f854e04a8761bf76b1e0
+  docs/models/getlasttradespricespostresponse.md:
+    id: 83de06b70ea0
+    last_write_checksum: sha1:b85cb84f0007c764ef90478420cc351d2fe8700d
+    pristine_git_object: 1eb0901fb511920adb6fe988488279e79192b437
+  docs/models/getlasttradespricespostside.md:
+    id: 4b731965691b
+    last_write_checksum: sha1:e13bdf9534abfa0cc5a61ace1565750caece15f0
+    pristine_git_object: 4dd67e7863999ba3873d535e05bd81545997e779
+  docs/models/getmarketbytokenrequest.md:
+    id: 59b967314b53
+    last_write_checksum: sha1:5b226ddabad26cbfc66cc38e267fe393d7b7dd6e
+    pristine_git_object: 9319b9ba4b59ede90f08eda613a149b6cddf34d5
+  docs/models/getmarketliveactivityrequest.md:
+    id: 7c3884ccc122
+    last_write_checksum: sha1:617fa002cee96d5b70edc85c4c832104cac60bf1
+    pristine_git_object: 189542f40a7e9a2aa657ae23479cdc0ed826d01c
+  docs/models/getmidpointrequest.md:
+    id: c64b4badded0
+    last_write_checksum: sha1:83a094e98582bf1ad418fe99bdff4cbfd40b4c9c
+    pristine_git_object: 94df476d195afe8e84df0581d3b19a8a00b460e2
+  docs/models/getmidpointresponse.md:
+    id: 8a37b37c93d9
+    last_write_checksum: sha1:14d0173e85ffaba81863f13fdc192f6692928b62
+    pristine_git_object: 9c28266c84cf666395d2bee5800c51b56ee94c75
+  docs/models/getmidpointsgetrequest.md:
+    id: 3a249fff80bd
+    last_write_checksum: sha1:6fb1ff313b7febcccc6072074a359bdd83b50041
+    pristine_git_object: d33cc28b7612091f7d07d721ef0cf95e6d40dbde
+  docs/models/getmultimarketsorderby.md:
+    id: 8c530d5d81f3
+    last_write_checksum: sha1:5b703c2f64b640eb22c7fa5ef608321ce053897c
+    pristine_git_object: 235b900c2de95615f6e3516c81181f355ae353b0
+  docs/models/getmultimarketsposition.md:
+    id: 9abe10ef0ed6
+    last_write_checksum: sha1:b68e1da6bcc5d8c27613646cada8678f22ea25d2
+    pristine_git_object: c825006931806cba166b1094d6d5c2ab2db2b34e
+  docs/models/getmultimarketsrequest.md:
+    id: 9c77c5a809f5
+    last_write_checksum: sha1:0661d916054443eecd7de79f678b67928987e1b1
+    pristine_git_object: 01afcf4ebaff1fb8c0c9b1e3bab21715e4b037fe
+  docs/models/getnegriskbypathrequest.md:
+    id: 626f2e46865f
+    last_write_checksum: sha1:44730b3b88101f6ac88c6b75fec07cb56b007800
+    pristine_git_object: f3fd2a6cb1c429f4d6f49d45a567b884a42b532b
+  docs/models/getnegriskrequest.md:
+    id: a8f823071af4
+    last_write_checksum: sha1:d967a2cc7b40c93f328eab1b760b7c86ced133b9
+    pristine_git_object: 7546a5679ac23a114d71d4fec4a95164cd9e15eb
+  docs/models/getnotificationsrequest.md:
+    id: 801e181e5a46
+    last_write_checksum: sha1:d16aea21833b095cec81142449af048655e5639b
+    pristine_git_object: 73d1d1a022cfe4b1b680ea5799211aa080c8113e
+  docs/models/getnotificationssignaturetype.md:
+    id: 506559ae0625
+    last_write_checksum: sha1:2f82093a61c8c995cb7a53cbf130696f5195784e
+    pristine_git_object: 0d6eb132f62c210ea365047503b458e6829bae88
+  docs/models/getorderrequest.md:
+    id: ca60f66bd5ad
+    last_write_checksum: sha1:29894dbbf5c27c9493015b2a3277e61abd516ae0
+    pristine_git_object: fc541b913846eb34e9f7b455a60bade79b432b7d
+  docs/models/getorderscoringrequest.md:
+    id: edf7cb5c79dc
+    last_write_checksum: sha1:ee222ad16a91e9a89b14ff77ef32023d37443238
+    pristine_git_object: 2828cc169766ce879895a3c01dbd30bfcccbf352
+  docs/models/getordersrequest.md:
+    id: 54f72d5b47b0
+    last_write_checksum: sha1:55cd8fad817925bbf3b2c70be2f8dfd8ec6b61dc
+    pristine_git_object: f7d7c0a3040f3afec1179b5bb76c8c203cd30074
+  docs/models/getordersscoringrequest.md:
+    id: c6c62c8c52a5
+    last_write_checksum: sha1:db85f5a61ea629011a3170e71f20f25ec5b3fb4d
+    pristine_git_object: 725563159ecb935e1c1844bc4ef7174e14fd2e42
+  docs/models/getpricerequest.md:
+    id: 7cf947af00f3
+    last_write_checksum: sha1:fdcd7fb87152a13b9c972aaf79c8617bc8167707
+    pristine_git_object: ebe1275eaf0b19fdb5dd3779f949c38d08016448
+  docs/models/getpriceresponse.md:
+    id: 9abeb8ea46cd
+    last_write_checksum: sha1:d3f64acc1f24a607e4d4d94e7843e70064bf30a9
+    pristine_git_object: df24f9d3c5f8e50f0db841a06572f7b0c6041fdd
+  docs/models/getpricesgetrequest.md:
+    id: c668a07dd9eb
+    last_write_checksum: sha1:76603f92fdcf6fc121b4db8a62de4dbb19338e32
+    pristine_git_object: 84208472362a677c649843d516b903a78720d71e
+  docs/models/getpriceshistoryinterval.md:
+    id: 2e1da2e71247
+    last_write_checksum: sha1:5f4a9c3b339c9d08660089e6d4ea404eaf8c94e6
+    pristine_git_object: 78cef6b7f06e460c66b123af0c76c3ec78131ee0
+  docs/models/getpriceshistoryrequest.md:
+    id: cb56f904528c
+    last_write_checksum: sha1:3bcf905d7fcf367a041d3e0f5fb29b7c04e7eea0
+    pristine_git_object: 0679f97b71bb83e795acdf6039ae8c477adc404a
+  docs/models/getpriceside.md:
+    id: be21c225a72c
+    last_write_checksum: sha1:242f595f1293ec2b74e88c767979925a5fde7f33
+    pristine_git_object: c000475848ac1b71bd9cd019229181b4761236d9
+  docs/models/getrawrewardsformarketrequest.md:
+    id: d9ecd8bc94ea
+    last_write_checksum: sha1:cd9f4ed3e87df450df0741fb48dae38abd758439
+    pristine_git_object: 2285edb0ff5f7a009a1d2e74ae9537e338735de4
+  docs/models/getrewardpercentagesforuserrequest.md:
+    id: 52a59a1f59e7
+    last_write_checksum: sha1:6982016f86b95979ed2ca47229abdbf08a51ce37
+    pristine_git_object: 62b60ac4c60a4cb2738ef4e6e3170ee968386e8c
+  docs/models/getrewardpercentagesforusersignaturetype.md:
+    id: 02b538183163
+    last_write_checksum: sha1:8d7c1eafbc145da9dd7ea8d6539065756588767c
+    pristine_git_object: 5db9eb89e880f0f4f50edbcf24902810dc40cfdb
+  docs/models/getsamplingmarketsrequest.md:
+    id: cd2add7f59f9
+    last_write_checksum: sha1:cebec9b63b319313c42efc9943be80a99fc193c5
+    pristine_git_object: 2fe2d7c87fab1023765b43562aba6dd2a82a3d60
+  docs/models/getsamplingsimplifiedmarketsrequest.md:
+    id: 1202bb430f9a
+    last_write_checksum: sha1:a05b4f1fc7be939917fded3894797d965a4d6319
+    pristine_git_object: 5e1337dcf4c7f14a34d6bb6b93650754e8437d84
+  docs/models/getsimplifiedmarketsrequest.md:
+    id: 2b3b0d6325f0
+    last_write_checksum: sha1:4c4c13d4273a18a18fdf7d4bb7f6020571ec9d36
+    pristine_git_object: 6529e20844aa95737b68a66fcd576cdcdcb8b689
+  docs/models/getspreadrequest.md:
+    id: 7907d01a5699
+    last_write_checksum: sha1:77f85cfcb66ed7ef3b33a10f003e044b7fe3be04
+    pristine_git_object: 44069e1d5bc95be82c97c500fcd3bb8bcc1b83c4
+  docs/models/getspreadresponse.md:
+    id: b92a3026f200
+    last_write_checksum: sha1:20e3d264556e855c471a525c2ec9278b49e8629d
+    pristine_git_object: 1546ff3c4fa09b212b0f1f9349613bc3f40e64e6
+  docs/models/getticksizebypathrequest.md:
+    id: 15f274efc866
+    last_write_checksum: sha1:1352594b684e9afed3f4116bef07c50a52b17da5
+    pristine_git_object: 8e09bcdd90c2a028619e294794b3c908ba2299bb
+  docs/models/getticksizerequest.md:
+    id: 90cb98060fbf
+    last_write_checksum: sha1:7f69b6463670dcc55f75075e4bf27d59f18135cf
+    pristine_git_object: f5d053967c030992a797940a7ca084abd9d53382
+  docs/models/gettotalearningsforuserfordayrequest.md:
+    id: 4793de53b46e
+    last_write_checksum: sha1:89456902a18427fa43a438a95d46a38610b54e75
+    pristine_git_object: 290c956de70b5fbcd842d158c8bf61c3a794eb51
+  docs/models/gettotalearningsforuserfordaysignaturetype.md:
+    id: 56e7d4c6f675
+    last_write_checksum: sha1:c04df6da3f2d9b0287fd0b0dbb47215fe3de0679
+    pristine_git_object: 9464c95b4d5c7c54b59aec34f8c3ede550e19b99
+  docs/models/gettradesrequest.md:
+    id: 486c98dc4664
+    last_write_checksum: sha1:b5ba2981cb8a00945a570592a8ca53b2d21def46
+    pristine_git_object: 7a53478f4f90368bbd64cd78b9e6790f3dd6870a
+  docs/models/getupdatebalanceallowanceassettype.md:
+    id: 10cbebcbfd45
+    last_write_checksum: sha1:5457cbc4ca028ecf80ccde08a7584dadff7c576c
+    pristine_git_object: 887542192bd8c606de59c65abbf3605407f4107e
+  docs/models/getupdatebalanceallowancerequest.md:
+    id: c3ba0f2faae7
+    last_write_checksum: sha1:0e1e502640f2f3cf74d97f0144b27f5ce191cb22
+    pristine_git_object: db634c55068e7b8408bd73462c6d733d950901bf
+  docs/models/getupdatebalanceallowancesignaturetype.md:
+    id: 2a2bd0b627d6
+    last_write_checksum: sha1:d64ed9ae457b136eb29870b83cac570bb4ba8399
+    pristine_git_object: 98ccf0bc1d1f45ebcc26b399cd9c566ee11686b1
+  docs/models/getuserearningsandmarketsconfigorderby.md:
+    id: 3c63eaff49eb
+    last_write_checksum: sha1:bd4eec1c55923614788ad681fd9604fc85b1383c
+    pristine_git_object: c732e5beb5579e6e8ca5d63b23a701f3a5534b01
+  docs/models/getuserearningsandmarketsconfigposition.md:
+    id: e846a29fcd22
+    last_write_checksum: sha1:82b937a4eac91ebc4eeab6eb759c3ca0d9971605
+    pristine_git_object: a7f383b8226318c6ed07e504477de854ba558624
+  docs/models/getuserearningsandmarketsconfigrequest.md:
+    id: e73e739efc22
+    last_write_checksum: sha1:878004c0ff54e04a0304d10f38f1f6357ba5bda9
+    pristine_git_object: 60f86b4d420369aba3b0ae3d002d19d2a77a52af
+  docs/models/getuserearningsandmarketsconfigsignaturetype.md:
+    id: 7eedb5bb4d5f
+    last_write_checksum: sha1:7a74d86bfe034986ffd9b7f13ddf8459b9e26ebd
+    pristine_git_object: 065a625b316d5baa3f4522125db64185c79b2814
+  docs/models/heartbeatrequest.md:
+    id: 009f56f1c68d
+    last_write_checksum: sha1:dae50b7b3648e068675a83e6de3710ce5e78824f
+    pristine_git_object: a6993e53696b5a8161d2a2c2de3f08ef2c7cae79
+  docs/models/heartbeatresponse.md:
+    id: 3ee003c9863f
+    last_write_checksum: sha1:eb1e4580a57db973299302f1a9d908ac52f434bf
+    pristine_git_object: 76dde7a009219f8c8bd677c054a049cbea15b176
+  docs/models/heartbeatv1response.md:
+    id: 279656c826b1
+    last_write_checksum: sha1:82c6d53e69876210ac987614988794e5d27cec6c
+    pristine_git_object: 06106c54843dc5a554d4887ecef9016e122af189
+  docs/models/interval.md:
+    id: 11a74d2c19c0
+    last_write_checksum: sha1:27627e210bfe928b64e3c2af225389f2383589f8
+    pristine_git_object: 5bebdcedb2f76f51500703a3a0bb427b9cce5dd3
+  docs/models/liveactivitymarket.md:
+    id: 46b453834754
+    last_write_checksum: sha1:5081071b22ab1586823e56d3f02875d2fb5ab918
+    pristine_git_object: 81752356c99efe7c5fdfe8683f46155968585b44
+  docs/models/makerorder.md:
+    id: b895e21d82a2
+    last_write_checksum: sha1:31f02b598dfb52022b30631b80084119d57bb985
+    pristine_git_object: fa4a06c6d014727d063880233efaeae0ce3ae68e
+  docs/models/makerorderside.md:
+    id: b4023619aba6
+    last_write_checksum: sha1:fddbc7d8d5dab5347490aed7a5b132a5dc281c72
+    pristine_git_object: c634b2ca0b12abfa5c420cdfa35cae29cd03615a
+  docs/models/market.md:
+    id: 0a877a49c7ef
+    last_write_checksum: sha1:fa5ca36a16839d5ea5f3ca14e67bafea9981ff5a
+    pristine_git_object: 883e4c8047f0afd4eec92129a9ec9a7777b8ce71
+  docs/models/marketbytokenresponse.md:
+    id: 7a9daba584f2
+    last_write_checksum: sha1:324bc40a7ee8150bca8a64df60b1f1a233f0cde2
+    pristine_git_object: 6d9e5bea807cf78c6d2a79434e8995f9d4ea5891
+  docs/models/marketprice.md:
+    id: 33b2bb369f51
+    last_write_checksum: sha1:731e7df8bc1563872752d59e32fe6e10e1c7b5b2
+    pristine_git_object: ab396258af23862cf5b46b280e5d35f469ecbf29
+  docs/models/marketreward.md:
+    id: 130867d385e3
+    last_write_checksum: sha1:66afc1d8ac6ddd522e625fc505e4d4a8c1a372fb
+    pristine_git_object: dd74e0ae559a077a948842eee5e365795d95363b
+  docs/models/multimarketinfo.md:
+    id: 8dbbd41b92f4
+    last_write_checksum: sha1:498d6000c79d32aae35257a1254a381099ed624a
+    pristine_git_object: 533893c13293d1ef2cd741a5cf071f5f81cf05d0
+  docs/models/negrisk.md:
+    id: 74a0ec61d8e1
+    last_write_checksum: sha1:843dbebc2d0519d03e2b2bbbd8fc89b1ba75565e
+    pristine_git_object: ee3e19e74a35fed02190265517ace3265f771e4f
+  docs/models/notification.md:
+    id: 3d02056241c3
+    last_write_checksum: sha1:7920cf81d8394d76bb9812397ee8b8755f99ef05
+    pristine_git_object: a0cf575060eb8dfd237de18a6140cb4d70068561
+  docs/models/openorder.md:
+    id: 14ff182a2602
+    last_write_checksum: sha1:1625849fc91ece009414f5a0425a838c7af930e9
+    pristine_git_object: 3b8984edfd842e974767181e46ed8bc01e5c1b2f
+  docs/models/openorderordertype.md:
+    id: d4881df0aa2d
+    last_write_checksum: sha1:50bb440b91463110a3f2b3084f75feb2a63d8a3c
+    pristine_git_object: a9ed0120861b4ac513c553143481534ccf2cb078
+  docs/models/openorderside.md:
+    id: 5ee7fed529ce
+    last_write_checksum: sha1:c9f09e93c8a5796c0b5b774a783e50c304d89105
+    pristine_git_object: d40ca5d09857b051335d916ded3cc00b4af0843c
+  docs/models/openorderstatus.md:
+    id: ae7788b7929c
+    last_write_checksum: sha1:7c99be11ffcb653d27506baff0d940cb6724c5fc
+    pristine_git_object: 15125240bfbb53d7ae9b5663e30d121a8d41256b
+  docs/models/order.md:
+    id: 5d2682daf79b
+    last_write_checksum: sha1:56536d1d9b3190f44831a3199cc8c498f93346bc
+    pristine_git_object: 205309402874e781d462c6684e95de82caaba11e
+  docs/models/orderbooksummary.md:
+    id: 7fe803a387f3
+    last_write_checksum: sha1:7eaebb4d0956feb694f8ae8f56e7bf3d20bdcb95
+    pristine_git_object: 4dfd30bbe2540f7ad1d3f7da0174ab992acbe630
+  docs/models/ordermarketcancelparams.md:
+    id: cd32e9f845c5
+    last_write_checksum: sha1:b84b569971054cf37495fc4dab607badf3f2863e
+    pristine_git_object: 24548414f1f34e9ed8bb0cc80fa7155dee65e1fe
+  docs/models/orderscoringresponse.md:
+    id: 48c5b0be67cc
+    last_write_checksum: sha1:a645c1f6d8169688396cf6716a4de235152dee12
+    pristine_git_object: 464cca3782109139d4835ab24c4ce87069629283
+  docs/models/orderside.md:
+    id: a541685a59a7
+    last_write_checksum: sha1:2a94e6740ce604696b659a2e09d6a3246909e477
+    pristine_git_object: 3a323263d65083a4b19fef700ccbc23520e83b43
+  docs/models/ordersresponse.md:
+    id: 074d5605bb42
+    last_write_checksum: sha1:029c3c3cf2b832b29034c4fb20af8b83f3ca3bda
+    pristine_git_object: ca10ea0b96bd51d6ad920010a6aa47a2f3720176
+  docs/models/ordersummary.md:
+    id: 95715516135b
+    last_write_checksum: sha1:4b4eca6145a2d8074e17408b0803a99f1a61a8ef
+    pristine_git_object: cfede930963c45c462a9736e613256adc76373c0
+  docs/models/paginatedcurrentreward.md:
+    id: 9b105f3702f1
+    last_write_checksum: sha1:9d3f4efb405faaa1ca1dee2a9af886e298f0b9b5
+    pristine_git_object: b79687c5c0eb8526d21db90c0a47456bde4779b9
+  docs/models/paginatedmarketreward.md:
+    id: b0bdd3a0d084
+    last_write_checksum: sha1:ac5767d13312d9837375107df86ff2493430fb1d
+    pristine_git_object: 86a3c13c476889c6c6ef14c3564dcb89a9d1c0c6
+  docs/models/paginatedmarkets.md:
+    id: 209ba9ab905c
+    last_write_checksum: sha1:f3ecb78188f2d9a3c7d4c531c10fe99822d15571
+    pristine_git_object: e0b06b50f98495c028321fde9e0918b507de5c70
+  docs/models/paginatedmultimarketinfo.md:
+    id: 25c06124b14d
+    last_write_checksum: sha1:4877e3a5d328d7f6ea13b55fc0e0d1e2b590559f
+    pristine_git_object: 7e9b2aca4972c0f3500a208f26d6f2e255d16037
+  docs/models/paginatedsimplifiedmarkets.md:
+    id: 989b663d6318
+    last_write_checksum: sha1:874291b3f0991866987107ea0cb8ce42fedbf1b5
+    pristine_git_object: 09b084647910a3615352fbbae2c6b3621baff84c
+  docs/models/paginateduserearnings.md:
+    id: e245da849ea2
+    last_write_checksum: sha1:de69eb128f81ade189c502bcd70ddea34ee9d0f4
+    pristine_git_object: 3d4f5f4bed18e5cea290ce519bf813fc6238a122
+  docs/models/paginateduserrewardsmarkets.md:
+    id: a7a70b0a1543
+    last_write_checksum: sha1:fe92d15a5352bc4ea9df12f1484c4e3da088852f
+    pristine_git_object: 5ef40637666f9e2b0c9bf2364b7fa0e1c2c2be0d
+  docs/models/priceshistoryresponse.md:
+    id: 9ae1bcaddec9
+    last_write_checksum: sha1:cf4fec1c196fe081a829ce94f65d3681e49ae982
+    pristine_git_object: dc7f05e36aa26568460ea4ce09940eff7ee28cf1
+  docs/models/rate.md:
+    id: 85de0d5f4416
+    last_write_checksum: sha1:a18cb409604d81bb06c06be8c251a73f29b195b9
+    pristine_git_object: 6c3e7fafee4c6d28f6552b1444517bdc95484d8c
+  docs/models/rebatedfees.md:
+    id: ef2a21bbfe96
+    last_write_checksum: sha1:f77ca30776b0a3bebc38e356e08f78f9fd6e82a9
+    pristine_git_object: 760c8331629b612ecd94d2248be7bcaba6203f07
+  docs/models/rewards.md:
+    id: 4551c882db3e
+    last_write_checksum: sha1:202476d3b849af7cdd07c581388ed8429ce0568a
+    pristine_git_object: fe3ee7e07ff691b58ecb671ccad10337531fdae4
+  docs/models/rewardsconfig.md:
+    id: fd010fbff4ac
+    last_write_checksum: sha1:851df0263839d937f4b9e064be4904c329dbd2ba
+    pristine_git_object: bfc42826ee3cc213032bd10c0c990efe7900216d
+  docs/models/rewardstoken.md:
+    id: 9d334e9a8bd1
+    last_write_checksum: sha1:2a21f56ddcb172370215ebd111ff0af39ea4f448
+    pristine_git_object: 4de5a455e27f50db522028f6ab8de4fb0fc81a5c
+  docs/models/security.md:
+    id: 452e4d4eb67a
+    last_write_checksum: sha1:422f3f60cc656f8d81802dc0bdd54c7280630a80
+    pristine_git_object: 7fea0eb36824b3fec4d25b890a7449af717b3ee0
+  docs/models/sendorder.md:
+    id: 297e5a1a0055
+    last_write_checksum: sha1:43b7f6f5415509f3a9e58a71d85431e565d6ac6d
+    pristine_git_object: fbf0cf965a6f923b5867a74f0525096506ae8827
+  docs/models/sendorderordertype.md:
+    id: 5cf278727726
+    last_write_checksum: sha1:82b8bde6aa7884fdcdb88ee00705bed79feb46e2
+    pristine_git_object: 6257b924c4293d46ff60adfa4a3d63535a2164e3
+  docs/models/sendorderresponse.md:
+    id: 51a8ec66700c
+    last_write_checksum: sha1:64e494b97abc749cf47f59dd1a26c9af75491ec8
+    pristine_git_object: eb74eb00eafe3465bff60550074bbaafdb32f536
+  docs/models/sendorderresponsestatus.md:
+    id: e3d7321d9f13
+    last_write_checksum: sha1:7bba3cf81515ee29aaa84a9c468561e996596174
+    pristine_git_object: 182cc295bca4d9397d0254a2ba2c18fa1b0f87cc
+  docs/models/signaturetype.md:
+    id: 1dd4b2d27267
+    last_write_checksum: sha1:8b7f19e22cc5ed7f7b32574bd5be9c7715eba8f0
+    pristine_git_object: 293989e17bdabbf41b79fdb010d8cb4cb2285cf1
+  docs/models/simplifiedmarket.md:
+    id: b6818ac825b4
+    last_write_checksum: sha1:00b2c02ef524402743df2d61838620af33d6d3e2
+    pristine_git_object: e2368b4310e3d7f559052f691c492f156ca4a410
+  docs/models/ticksize.md:
+    id: 723096a0e0d7
+    last_write_checksum: sha1:2b19e773c86ced3be5c6d23e8fd09a0190fb2213
+    pristine_git_object: 8cc228cbdd72e9e14c67a7dca96d15b4f6588d42
+  docs/models/token.md:
+    id: 46126814fa13
+    last_write_checksum: sha1:6e7f0b92bb2f97bb4f2da70991027ed2d66bce58
+    pristine_git_object: 6c1bbc212bcc2acc042f71c7134646111584973c
+  docs/models/totaluserearning.md:
+    id: a17265a43b61
+    last_write_checksum: sha1:107fee65e0181f4b14fddac5e65b830a7c70d086
+    pristine_git_object: 0ebf6c646dd984473044f350fcd35dc0376f06b2
+  docs/models/trade.md:
+    id: d747207a6666
+    last_write_checksum: sha1:64c3c43a20574ef9fd1109097ef936bf43cd58e5
+    pristine_git_object: 0aa06f2dd2fddc2393e5615eac46efaf10c05a49
+  docs/models/traderside.md:
+    id: 5a2c9dc9b54a
+    last_write_checksum: sha1:d9749997792d6b941d5341eb1a9c707d53c90e81
+    pristine_git_object: 113a8e48cd464f580b3067593bed09cd1985e446
+  docs/models/tradeside.md:
+    id: 6c682db54449
+    last_write_checksum: sha1:4cbcd449c39716b8f947f7870a499e58ba3ff6bf
+    pristine_git_object: 9e17b5098aceb910415efb43ac2ad01bfbedb1c0
+  docs/models/tradesresponse.md:
+    id: 3655e75ed98c
+    last_write_checksum: sha1:13d8f001eba503a6b14d230676c6b38583a4b0f7
+    pristine_git_object: 7b3a96b080e2b0c4bef3d11845d05fa4e49062e3
+  docs/models/tradestatus.md:
+    id: 73a06fc58382
+    last_write_checksum: sha1:591237201c7cb751b1cdc597e6d4267ef3d4f829
+    pristine_git_object: 9927e2083727c9bc73a1015c9636b9a2b79f28a0
+  docs/models/type.md:
+    id: 98c32f09b2c8
+    last_write_checksum: sha1:e2b67f1ca67cd9c82017d7fa8e14ecfebdff8265
+    pristine_git_object: 5fa769f7c8416f61b4bb9c78ff0e96f4b93f53dd
+  docs/models/updatebalanceallowanceassettype.md:
+    id: dd0b69c10ed9
+    last_write_checksum: sha1:1643d5a6c8499145670863a610ec58068c159603
+    pristine_git_object: 05b6168a580094160209d976767317bf7de4eedc
+  docs/models/updatebalanceallowancerequest.md:
+    id: bdef0b9cb9c1
+    last_write_checksum: sha1:2e160a19823ae938f6873403eaa74879d2255a17
+    pristine_git_object: 3f806f815b01bf25c535b3e1228d644a2d6484d8
+  docs/models/updatebalanceallowanceresponse.md:
+    id: 615d0f24d484
+    last_write_checksum: sha1:78980eeb356df5be14f2efea876945024fb2efd7
+    pristine_git_object: f255809af6a8966fc10e0af9d4faed611a71ec9b
+  docs/models/updatebalanceallowancesignaturetype.md:
+    id: 2a1205bb705e
+    last_write_checksum: sha1:a3a721f4f8aa3a462b55e7915d080bd811b4a92c
+    pristine_git_object: 09470e7038483de86f57fd7cb50698a42b0d80fc
+  docs/models/userearning.md:
+    id: 16a3c9945716
+    last_write_checksum: sha1:6e81512f7a7264af29ef11496f098c93f5754574
+    pristine_git_object: 739e663a518ba2bbf141e932632176c252ab976e
+  docs/models/userrewardsmarket.md:
+    id: c6b485edb621
+    last_write_checksum: sha1:a38db3a5d38bc65c8eebb7e282f79d0684d44bc2
+    pristine_git_object: fe276b764e61d1fd4ead778dcdfdf06257dfd884
+  docs/models/utils/retryconfig.md:
+    id: 4343ac43161c
+    last_write_checksum: sha1:562c0f21e308ad10c27f85f75704c15592c6929d
+    pristine_git_object: 69dd549ec7f5f885101d08dd502e25748183aebf
+  docs/sdks/account/README.md:
+    id: 2d1d67055b31
+    last_write_checksum: sha1:7da5f424b8b709642cc83c7e9755e4cdb63bfe33
+    pristine_git_object: 53ff055d05d01cf9e19895cbfc1376e14cd4839b
+  docs/sdks/data/README.md:
+    id: e577c8b8e64d
+    last_write_checksum: sha1:8cd92ce6acea259b3e3d12cd7a7d09f69ef91aa8
+    pristine_git_object: a319e634197ca8c1f87b62ecaed724c4cf6e0faf
+  docs/sdks/marketdata/README.md:
+    id: 19758a129b31
+    last_write_checksum: sha1:1e8e12f13f704a59b17824a46209a27a80f39091
+    pristine_git_object: ddea6263fdb8d5cb0d2923a789fdd519d7e2d85e
+  docs/sdks/markets/README.md:
+    id: 885730cf5426
+    last_write_checksum: sha1:37a447ff630ee8fff9633e1fa0cede0d25291059
+    pristine_git_object: b56749701d153ff34b53a7b6a4bbe7d5dcd143a8
+  docs/sdks/notifications/README.md:
+    id: 271bac956045
+    last_write_checksum: sha1:26a1cf1d81894fc3b668c31172079c2777a9662b
+    pristine_git_object: 3e72cf6e19d3aac375e9da5ac761b3adf1ecd4a7
+  docs/sdks/rebates/README.md:
+    id: cb19de1d9989
+    last_write_checksum: sha1:be8f62fedc41db4b9cdc338350a11d5dda4a6614
+    pristine_git_object: 172c0afb23633f15df20a7d626efe93e1fe1d96a
+  docs/sdks/rewardssdk/README.md:
+    id: 37bf7d853e55
+    last_write_checksum: sha1:0436a24d26923fc61061d81b9d35ea82b506cf84
+    pristine_git_object: 6d1925507d66ed961c329787ff8b44979a808d2f
+  docs/sdks/tradesdk/README.md:
+    id: 4191800d0a60
+    last_write_checksum: sha1:4335ef428eb4840b394327aaae75872fdcfd2663
+    pristine_git_object: ebe7969219ec5d795dd163156402df4510903470
+  py.typed:
+    id: 258c3ed47ae4
+    last_write_checksum: sha1:8efc425ffe830805ffcc0f3055871bdcdc542c60
+    pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
+  pylintrc:
+    id: 7ce8b9f946e6
+    last_write_checksum: sha1:2c146cae1a730df5dc4877c0568dc65386672bfe
+    pristine_git_object: ef3cb72ad82d4bc22bd494953abff8862fd3f6a1
+  pyproject.toml:
+    id: 5d07e7d72637
+    last_write_checksum: sha1:8251869b3a387b16fbdc8f5b93dbeb38a898e191
+    pristine_git_object: 781c68cd7f94d8ede4e87e61ed9c405716661144
+  scripts/publish.sh:
+    id: fe273b08f514
+    last_write_checksum: sha1:adc9b741c12ad1591ab4870eabe20f0d0a86cd1a
+    pristine_git_object: ef28dc10c60d7d6a4bac0c6a1e9caba36b471861
+  src/polymarket_clob/__init__.py:
+    id: 4d6829cef1b9
+    last_write_checksum: sha1:da077c0bdfcef64a4a5aea91a17292f72fa2b088
+    pristine_git_object: 833c68cd526fe34aab2b7e7c45f974f7f4b9e120
+  src/polymarket_clob/_hooks/__init__.py:
+    id: e9b577c7d797
+    last_write_checksum: sha1:45a380490e968d8d95994dd97554ac60eeb6ae60
+    pristine_git_object: e763be4b171bbcf9c16caeaf381f8c92ce8d8e6e
+  src/polymarket_clob/_hooks/sdkhooks.py:
+    id: 250f8b479b0b
+    last_write_checksum: sha1:567f2e9d4254065442383f748f332f8090e4048e
+    pristine_git_object: 4ee77145ae48accca5e02eeddd30f0f210ad4dae
+  src/polymarket_clob/_hooks/types.py:
+    id: bdaf2e5c0b6d
+    last_write_checksum: sha1:d2cd1f971770299447d13762fcf51ef7de251790
+    pristine_git_object: 81f5ab07888b65c579534081bd5de80c8df0c37b
+  src/polymarket_clob/_version.py:
+    id: 50f80a594667
+    last_write_checksum: sha1:78f236de6210f1e40734b0871814ab88dacebc03
+    pristine_git_object: cc1c68392fd1b14178d40072f90be42173319dc5
+  src/polymarket_clob/account.py:
+    id: 9d80bf703088
+    last_write_checksum: sha1:8fb7142a7923b532551bce20ba4de86a2cbd0aad
+    pristine_git_object: 762d50539ab851e7ac7b51820d572a7a50efea07
+  src/polymarket_clob/basesdk.py:
+    id: 6600b15b8540
+    last_write_checksum: sha1:02fd254f37a2518cf5795f8977b30b755ac4c8f2
+    pristine_git_object: e8ed538e1ee9f82498419fa99583dae0b686a631
+  src/polymarket_clob/data.py:
+    id: defbb23eccf2
+    last_write_checksum: sha1:8b0218d0a321fba334b31a9965e0fd745e146133
+    pristine_git_object: 2024d2221b9d043af98449e42783b23cc4263435
+  src/polymarket_clob/errors/__init__.py:
+    id: 7621f239484e
+    last_write_checksum: sha1:eeaf63bdc0a4dcec6352048c4d49d28963fa09c3
+    pristine_git_object: 49bd8408a52954cc5373d86571ccd346815b7caf
+  src/polymarket_clob/errors/errorresponse.py:
+    id: f78bb2046702
+    last_write_checksum: sha1:3128eac1da82271316611be7c7c624681e0732b2
+    pristine_git_object: 82892e5a24249ed83a386456d4fd8a3308118402
+  src/polymarket_clob/errors/heartbeaterrorresponse.py:
+    id: 618f15263c57
+    last_write_checksum: sha1:4efc6022d110eff1a3afef8d2d1074357e3b7189
+    pristine_git_object: 79956de0e26fd1f4846ed3ba72155746afcb0f6f
+  src/polymarket_clob/errors/no_response_error.py:
+    id: e1607b780ac2
+    last_write_checksum: sha1:7f326424a7d5ae1bcd5c89a0d6b3dbda9138942f
+    pristine_git_object: 1deab64bc43e1e65bf3c412d326a4032ce342366
+  src/polymarket_clob/errors/polymarketclobdefaulterror.py:
+    id: 354141938bbe
+    last_write_checksum: sha1:b515dee33d613a85978ef57f12f5531fee07edc1
+    pristine_git_object: 51eeed92e83142c3981e7d794332ea8f3deb0c29
+  src/polymarket_clob/errors/polymarketcloberror.py:
+    id: f7d686f09e06
+    last_write_checksum: sha1:7234b33c830e6d1236e69a5fbfba8ddb53187ab8
+    pristine_git_object: b34eea1cf010192f5d9ea524b6acfc443ec6976f
+  src/polymarket_clob/errors/responsevalidationerror.py:
+    id: 38331397dae4
+    last_write_checksum: sha1:d0800bf72454d09b5fde220fd604ad38de802f55
+    pristine_git_object: f7b3a805f61051f172ad372818e9dff8e9eb6a61
+  src/polymarket_clob/httpclient.py:
+    id: 807a1d702e40
+    last_write_checksum: sha1:5e55338d6ee9f01ab648cad4380201a8a3da7dd7
+    pristine_git_object: 89560b566073785535643e694c112bedbd3db13d
+  src/polymarket_clob/market_data.py:
+    id: 44566df2ac90
+    last_write_checksum: sha1:5180e1f666006a551a7c0a98f3c8cf80d1c0d414
+    pristine_git_object: b07393db31b8e6ef92b1fe5b146a3d23edc4c4a0
+  src/polymarket_clob/markets.py:
+    id: f283b7f7d150
+    last_write_checksum: sha1:b457a52256fa83206961878efff290c266b916a9
+    pristine_git_object: 5b2c53664db492c2a0b2272d57729bffc447d9b6
+  src/polymarket_clob/models/__init__.py:
+    id: bc16c53e5b8e
+    last_write_checksum: sha1:453af8e2f850cad9c83bde69a2a489f6884fedd2
+    pristine_git_object: e21aee878ea72e4d9fbfba68b1161c692ef60747
+  src/polymarket_clob/models/apikeyresponse.py:
+    id: e8a70e4fd233
+    last_write_checksum: sha1:13142d09e5f81620be83296d0ceb3b5532e9e690
+    pristine_git_object: c1ea8ea81418b23d655e689593eaa6ec3a6bb343
+  src/polymarket_clob/models/apikeysresponse.py:
+    id: 66ea962f1cd4
+    last_write_checksum: sha1:5bba6d48daf44cd312740f1e592a2dcc5a7367b2
+    pristine_git_object: a2f39f83069653e6e1d53016ab5135fa3d96c9f9
+  src/polymarket_clob/models/assetearning.py:
+    id: d8c6fc4f0bf4
+    last_write_checksum: sha1:1cc7440e44dc52b79d46b91685afc00d9651ba88
+    pristine_git_object: 0f269fbf78b0ec74f83639dda1c17a45f72c46e9
+  src/polymarket_clob/models/balanceallowanceresponse.py:
+    id: 71dd9a5f9086
+    last_write_checksum: sha1:049fafc335a3f2cca198e25bf74a7293b1afe6ed
+    pristine_git_object: 194e3d989cdbe9e0297c2ae5654a53ccfb51fec2
+  src/polymarket_clob/models/batchpriceshistoryrequest.py:
+    id: 1f7ee2d3b437
+    last_write_checksum: sha1:7ea5d33de89b7c02598f393e52f68b24da88a9d4
+    pristine_git_object: e4214097c9e6a3ecc2301c9ee5fb54a3a9b4866f
+  src/polymarket_clob/models/batchpriceshistoryresponse.py:
+    id: b1bfa77df424
+    last_write_checksum: sha1:a3e8abac9571b0214565d33d200cb6b24ea54d6c
+    pristine_git_object: 3780f9440502e468e68cbfab16d1b995bcc0a869
+  src/polymarket_clob/models/bookrequest.py:
+    id: 011c8bfc7ad3
+    last_write_checksum: sha1:3a457c61ae3b474c4b981f8b0687f03df9f1d0b2
+    pristine_git_object: 3435bb4e4a173bc8254e74daff2516255cfdbc16
+  src/polymarket_clob/models/builderapikeyresponse.py:
+    id: 6636262f8326
+    last_write_checksum: sha1:300f732c92f33c87b9a7c4cde4373a5b5c8ec1fd
+    pristine_git_object: 267d807d095d377dd2616ac757bd4e8fee4304b9
+  src/polymarket_clob/models/buildertrade.py:
+    id: 3d66aa09c2fb
+    last_write_checksum: sha1:3af05e6a267a612f64d5ac251957ddb94a97a012
+    pristine_git_object: 97587494be22d3b342828ab3b2d67375df9e79ad
+  src/polymarket_clob/models/buildertradesresponse.py:
+    id: 8cdc58a5886e
+    last_write_checksum: sha1:01428aaf2690b097cef90ac48cac48457e11aacb
+    pristine_git_object: be0c8c55e3b880b1d7662cac11c2cde3c15c715b
+  src/polymarket_clob/models/cancelorderpayload.py:
+    id: 8c6b101e7fd4
+    last_write_checksum: sha1:9e5100bb1db28acf507e21aba1a8714cec434ef6
+    pristine_git_object: b78cf92bc9b0854c6f4c11100cfd8c71d15e24f2
+  src/polymarket_clob/models/cancelordersresponse.py:
+    id: b3babd83ffd4
+    last_write_checksum: sha1:db9e8d4aefb656f0ea560e55fc2a4eac18511b50
+    pristine_git_object: 6753eba96bf119acf5f5166a671cce24bcd58552
+  src/polymarket_clob/models/clobmarketdetails.py:
+    id: a1f121ec00e5
+    last_write_checksum: sha1:76e89943e1d67d867480f3e42a47701d3ea456ab
+    pristine_git_object: b381344f3517d7f05ad72c7bc9c2fe16bfeb8ed9
+  src/polymarket_clob/models/clobtoken.py:
+    id: a4ef327be370
+    last_write_checksum: sha1:4c6e57f7b080a051352e10859322f1f171f32f95
+    pristine_git_object: 6778d7c96580b5ee693eead7d08b688e51b0c871
+  src/polymarket_clob/models/closedonlyresponse.py:
+    id: e291c9b62480
+    last_write_checksum: sha1:fa0ba9c0478ed71106c7f24810d6b0cd3b2f4f77
+    pristine_git_object: 81ffaf6442c31db7135763ba4a2db3c714cd6782
+  src/polymarket_clob/models/createapikeyop.py:
+    id: 607df7807034
+    last_write_checksum: sha1:3623359a13c2c4bb073efe7f90469c311631782a
+    pristine_git_object: 090b67e498aa0647915e9947c6ad539d3d975582
+  src/polymarket_clob/models/currentreward.py:
+    id: 5e9c86420b2f
+    last_write_checksum: sha1:e694423074007b51c3ed978890164d3de98f5eee
+    pristine_git_object: 903a4871fab253f18d9d7340bdc0f795b9363eed
+  src/polymarket_clob/models/currentrewardconfig.py:
+    id: 156f5eb7c725
+    last_write_checksum: sha1:871311355743df92a8368136581de3eda6423c4b
+    pristine_git_object: ac69ba95ec0654b1473d9c330d19e70f68096cd5
+  src/polymarket_clob/models/deriveapikeyop.py:
+    id: e46dd366a722
+    last_write_checksum: sha1:943411b16fd25bc7e2ebe8e14b439456bd0b8cec
+    pristine_git_object: 59dac37f8a773a724e643be254fb6e574c25100c
+  src/polymarket_clob/models/dropnotificationsop.py:
+    id: 78537f609727
+    last_write_checksum: sha1:842a9873fc12e9f9a798973a2bc710deae0b7ee7
+    pristine_git_object: ff61b92a5eae2fa76ef8f8dc566a7286fe8b20e6
+  src/polymarket_clob/models/feedetails.py:
+    id: 96f3dee2295e
+    last_write_checksum: sha1:770c38a53fc14a5006d0425fa67a487b58d0137f
+    pristine_git_object: 516b1dda6aaa3f8b65f0c93bfa1112a97d05c620
+  src/polymarket_clob/models/feerate.py:
+    id: 7bb124b1afaf
+    last_write_checksum: sha1:80fbf2651145c5d529325a7e9e05031f55c512bf
+    pristine_git_object: 63642ab168fb642427720cb434960e0724ae7a5f
+  src/polymarket_clob/models/getapikeysop.py:
+    id: 0a2de9603e5f
+    last_write_checksum: sha1:1f8902d043a530949f4c34c790c0ed322fbb83e9
+    pristine_git_object: 446a06df6f229e6a1133b52ee6d1072686504a91
+  src/polymarket_clob/models/getbalanceallowanceop.py:
+    id: ccd7237e0eb7
+    last_write_checksum: sha1:443eecf6eaec5d372b8c08f47f872ca2c119a550
+    pristine_git_object: 18cc2f563aec59cf2b22b5a276731fa8fd21c1e3
+  src/polymarket_clob/models/getbookop.py:
+    id: ca81c94b39fe
+    last_write_checksum: sha1:ff1122335daa8d77aef5c212aae724da9817bfd6
+    pristine_git_object: eab667ff221f9e848941f1c33def19d3ce3f4ce2
+  src/polymarket_clob/models/getbooksgetop.py:
+    id: 606a414e3fc2
+    last_write_checksum: sha1:13cfc326712efc9c336e28644b15f91e47757e52
+    pristine_git_object: f5a58e7e21116c85b9e26616fcd8a680c5c06008
+  src/polymarket_clob/models/getbuildertradesop.py:
+    id: e02a4a8489b9
+    last_write_checksum: sha1:7259becce91c70c9e13fe7ec750f4feca7e1fb63
+    pristine_git_object: 18e146e5e070d0e5fe17df62fbb719d3903d7c9f
+  src/polymarket_clob/models/getclobmarketinfoop.py:
+    id: 73acd3557b3f
+    last_write_checksum: sha1:a7b25e6199757f8ea36a4bbbfb8529c13153f95d
+    pristine_git_object: 05be16f54f2512d55daca6be4669918c6190023a
+  src/polymarket_clob/models/getcurrentrebatedfeesop.py:
+    id: 29c43aa81b00
+    last_write_checksum: sha1:2c18af172529ca4b4c3688ee053350dae3b2b25e
+    pristine_git_object: 76f12ef914c04a6cf9ab717cfb27a2ee76b8014a
+  src/polymarket_clob/models/getcurrentrewardsop.py:
+    id: 3c2b9b8c204f
+    last_write_checksum: sha1:5c6f33d398bac28d7254d7a6ec20624ea73963a3
+    pristine_git_object: 0a2d92273c591fe9d4484ec34990a9e7462a9d44
+  src/polymarket_clob/models/getearningsforuserfordayop.py:
+    id: fec1ecb84229
+    last_write_checksum: sha1:2c48c52c198abe3b5deed01e8642528f8516bfc8
+    pristine_git_object: a00b809fd5bacf8d2d525e7136eb5a56ecdc7841
+  src/polymarket_clob/models/getfeeratebypathop.py:
+    id: fd9c09284086
+    last_write_checksum: sha1:dc9ad8a89ab7f7d1ba7c63f8fb1426bb91cf1da6
+    pristine_git_object: 0697ef2ea3ef1c3759b56f5133c7947c9d12bcc0
+  src/polymarket_clob/models/getfeerateop.py:
+    id: 16ad4b72bd4e
+    last_write_checksum: sha1:2883d294a60238d4b710431c61480704af9f0d4a
+    pristine_git_object: b3c8e6115871bd0b6786afc860fa9781292c6c2c
+  src/polymarket_clob/models/getlasttradepriceop.py:
+    id: adc17ce44ad5
+    last_write_checksum: sha1:c1e44cc45db377cc77420f1db535fd0cabf91b15
+    pristine_git_object: fa466f4a7da7ded7dff4d42279f159694951f5de
+  src/polymarket_clob/models/getlasttradespricesgetop.py:
+    id: e454dc99c3dc
+    last_write_checksum: sha1:40c93a660300674125e08c727661f2ed59f8101c
+    pristine_git_object: 80823064c8d4e1fa95d589df8e5c6811f14dd161
+  src/polymarket_clob/models/getlasttradespricespostop.py:
+    id: 56743d4ead9c
+    last_write_checksum: sha1:78af32ea7c212e48c18fd5d42ef72d75a54b6f9d
+    pristine_git_object: f6376460bf03c7f1ae5b27eec0df6c28d2da3c39
+  src/polymarket_clob/models/getmarketbytokenop.py:
+    id: 520c6dbb5ce3
+    last_write_checksum: sha1:c93095e00a50f5814275e6e2e675fa8889fd7115
+    pristine_git_object: 7ffcde256c6a17b6a2c9d51f19bebf4c994e9fb3
+  src/polymarket_clob/models/getmarketliveactivityop.py:
+    id: ebccd5510c84
+    last_write_checksum: sha1:eb1d304e12b4c519166761c48e26a511f66bd434
+    pristine_git_object: 11cb78cbfe6a9411a7504bb75ef7713c4f51ab36
+  src/polymarket_clob/models/getmidpointop.py:
+    id: e8f854fa86de
+    last_write_checksum: sha1:d05c6ba8c8d005e2cec7acb97461200113a617ec
+    pristine_git_object: 1fd26b42b9d53c98a2b3254e25e50b591ce5cabf
+  src/polymarket_clob/models/getmidpointsgetop.py:
+    id: "5919741339e8"
+    last_write_checksum: sha1:d0cfcf210d8d67b02dfc99359c1ad416d0ddd1b7
+    pristine_git_object: 07e6a98dbb8c4401906335c0d7037d573a37f5e6
+  src/polymarket_clob/models/getmultimarketsop.py:
+    id: 46f0c9e8a020
+    last_write_checksum: sha1:7e8aa7676c6c6b24ee4e0a316caba3b36cbac340
+    pristine_git_object: 6b7b7eedd5ed49a79cf5a663895bcd01f2300777
+  src/polymarket_clob/models/getnegriskbypathop.py:
+    id: 07e31da12e3e
+    last_write_checksum: sha1:55b7749c88179de819bd56092d9015b6f3610315
+    pristine_git_object: 4cb6ac6caa1d6ad11cdbbf42db81de301bdf5d94
+  src/polymarket_clob/models/getnegriskop.py:
+    id: bcc948dce9a5
+    last_write_checksum: sha1:d3e87915b24493a7929254753eda055271973738
+    pristine_git_object: 39954bb14f29c0b3f137100c627dd1398cd86c94
+  src/polymarket_clob/models/getnotificationsop.py:
+    id: 939085e2945e
+    last_write_checksum: sha1:09ff69cbaefe8bb065cfe09618159c45fd6a248e
+    pristine_git_object: 0c77511c48e8780dde76b95c9ea288d922fb4371
+  src/polymarket_clob/models/getorderop.py:
+    id: 79721c2bd3d6
+    last_write_checksum: sha1:30cc18a760cdfa216582f22aebe07f176df02a7e
+    pristine_git_object: 864a2f1bb13b3f88d62ac953044f584e930c4e64
+  src/polymarket_clob/models/getorderscoringop.py:
+    id: 1a139d56cec8
+    last_write_checksum: sha1:f78369f5db28eff46e7cccf866c5a3f59ac08116
+    pristine_git_object: 383720a8c357711d41210496a83330ee7e052282
+  src/polymarket_clob/models/getordersop.py:
+    id: eb960acac418
+    last_write_checksum: sha1:2c4b118862b907afbfc61c2429d175fe8119fe60
+    pristine_git_object: 275202bf7549cbbc959fb77fd3a2aca6cf4284f0
+  src/polymarket_clob/models/getordersscoringop.py:
+    id: 68e1f298cfd4
+    last_write_checksum: sha1:443b1283d3aa8c96c0db6d05b91cf0e3fc583ba1
+    pristine_git_object: 676add802e6e30b1a86d2abc4ac8f3cc296291cb
+  src/polymarket_clob/models/getpriceop.py:
+    id: 278c7027f1cc
+    last_write_checksum: sha1:8d17cc0fec3280825b8a4ba6b24341ccc8ebea21
+    pristine_git_object: 092cc7e3f80181e7436050ad7cf5fa411d9c504d
+  src/polymarket_clob/models/getpricesgetop.py:
+    id: 9a9e36a871e6
+    last_write_checksum: sha1:9f8bc5a578569642d58bdf4b1bfc00e0e0eabc99
+    pristine_git_object: a68c9966ad5ebece642b5d9da66a5bc2b6553600
+  src/polymarket_clob/models/getpriceshistoryop.py:
+    id: d83201433d59
+    last_write_checksum: sha1:7626dd662ea136550bd323a3639a27d156edcfed
+    pristine_git_object: ec41f817672cfc4399e88822f1e37b81e7ba82f1
+  src/polymarket_clob/models/getrawrewardsformarketop.py:
+    id: c4358704e581
+    last_write_checksum: sha1:c987fbbae56daa0744ce69b36c860bda0bc0c143
+    pristine_git_object: 670bb997cb5edf132e35a60e59f8cf30bd4a86dd
+  src/polymarket_clob/models/getrewardpercentagesforuserop.py:
+    id: f9404e4bb192
+    last_write_checksum: sha1:059763461dc9bd296876213cb5c0023ed00562c8
+    pristine_git_object: 2d35541a6a55b2a66cc2800050838d7371253ec9
+  src/polymarket_clob/models/getsamplingmarketsop.py:
+    id: 5153ca02a286
+    last_write_checksum: sha1:67c48d1f90c3b70f38ed598dc9ac38a3a0d7666f
+    pristine_git_object: c2e163cfb510db177c4c052b7d32b01d73c784ae
+  src/polymarket_clob/models/getsamplingsimplifiedmarketsop.py:
+    id: c3d52173598a
+    last_write_checksum: sha1:14a00be70f01b4838ee73e6031af35bc9b084a0d
+    pristine_git_object: 8a03b4209dd7420198c006e50d585fd671d4dcad
+  src/polymarket_clob/models/getsimplifiedmarketsop.py:
+    id: 87c2b5b28bf6
+    last_write_checksum: sha1:2fe018fd7daa8c371ef7c6d7cc8f0e7311551cea
+    pristine_git_object: eb12e2d1f08367d899e7111d3d8189b155b59f86
+  src/polymarket_clob/models/getspreadop.py:
+    id: 78ce58fe68ff
+    last_write_checksum: sha1:fa81cd4ca3d55fcb576021922869433accc6fa0c
+    pristine_git_object: 9aa2b583915b5e5cfc54dec197d3a9fd15ab9e70
+  src/polymarket_clob/models/getticksizebypathop.py:
+    id: 6d996e57bff4
+    last_write_checksum: sha1:f0b6195569c12521b7768a0ca0de032fcfc94b2e
+    pristine_git_object: fe9e6ff58f89bc3b1a6296f90f9e8764cac1fd51
+  src/polymarket_clob/models/getticksizeop.py:
+    id: 9f41fc980d31
+    last_write_checksum: sha1:ff5c22025dea3bfab7c7caa82cc37c3c31fc5580
+    pristine_git_object: 6a7829be7fc34f77b66db88f205a1407847e8548
+  src/polymarket_clob/models/gettotalearningsforuserfordayop.py:
+    id: 202fc73fcce4
+    last_write_checksum: sha1:434e829e748b5e0672f1c819c6982107d0fedc60
+    pristine_git_object: d2b1c24c1a1dd533fdf96b386cb25e2229b96cbf
+  src/polymarket_clob/models/gettradesop.py:
+    id: 37cc8255b7e9
+    last_write_checksum: sha1:07db3792ae6ecba5e7d75828eda52dcce6ce8e6b
+    pristine_git_object: bdc2504ddcc8ff8c63f359ba28a20c4f8eb161cd
+  src/polymarket_clob/models/getupdatebalanceallowanceop.py:
+    id: e026621f02c2
+    last_write_checksum: sha1:4a6e7f4eacef27332e4892c9a6b6df1b1b11c00c
+    pristine_git_object: ba108fa202f7c34fae103741ed73735ca12d8811
+  src/polymarket_clob/models/getuserearningsandmarketsconfigop.py:
+    id: 5db3b4592c49
+    last_write_checksum: sha1:f2dd126d5322daf15a7a901599f5915247527b16
+    pristine_git_object: b3a9375b80c060852db26e7a701cdced1de6d06c
+  src/polymarket_clob/models/heartbeatrequest.py:
+    id: f57d25b7f285
+    last_write_checksum: sha1:6d46197d8a900c1c50fa5d52202b7c892b312934
+    pristine_git_object: afb60acb4a63a52e22ab8ed46f7206ca740a5774
+  src/polymarket_clob/models/heartbeatresponse.py:
+    id: 39c1a17c74be
+    last_write_checksum: sha1:16da913f6177204d2df6b510ad4d7aebede29e40
+    pristine_git_object: 2987e8b479ce406c1c44a432ec5dcf0743566d97
+  src/polymarket_clob/models/heartbeatv1response.py:
+    id: 2d634e036fc2
+    last_write_checksum: sha1:e3037397ee24f1ab5cb18a24bfb822baab512d57
+    pristine_git_object: f2405e399bd5f334843c4a0f4f8d08c9b181edfb
+  src/polymarket_clob/models/liveactivitymarket.py:
+    id: ce3ab7f2b823
+    last_write_checksum: sha1:b0d18fb114e3114bee763968bc99cc081a94ed1e
+    pristine_git_object: be033858a3d0be3283ade916f91df683a2d9b999
+  src/polymarket_clob/models/market.py:
+    id: 36c06d2b1bb6
+    last_write_checksum: sha1:811d235dfa8d8a5d0fe6aba68acfc2cf741f52aa
+    pristine_git_object: 9e99394fb7046211c6fa1f1aa704cbe07173ec27
+  src/polymarket_clob/models/marketbytokenresponse.py:
+    id: c3f92f7d54fd
+    last_write_checksum: sha1:c1a1e7d4d6b95b08c5dc7a977ef109bcbde9af98
+    pristine_git_object: b5680caab3851681ffc6abf232ac463aeee5f4b2
+  src/polymarket_clob/models/marketprice.py:
+    id: c2e86eb41bfa
+    last_write_checksum: sha1:db7f20c9561ebbb0181e32dce32ec5de0ed926ae
+    pristine_git_object: 5339023136877a5edd30263db7e7be65d70dc5a9
+  src/polymarket_clob/models/marketreward.py:
+    id: e27d7f5f6862
+    last_write_checksum: sha1:9f5c7be93f712e22ec76bdbad1279ac41d369929
+    pristine_git_object: c4b726bb12ab34113bfd127d9da0be623106810e
+  src/polymarket_clob/models/multimarketinfo.py:
+    id: 98f0d9709153
+    last_write_checksum: sha1:1284b38dc31ec164aaf1e78039bd4d6099766947
+    pristine_git_object: aeb7d90094088607c71d99f45ce047dab02d91b7
+  src/polymarket_clob/models/negrisk.py:
+    id: 48f7cf13960f
+    last_write_checksum: sha1:9cacff00124f3eaa24ec9418fed5c5a2224c49cf
+    pristine_git_object: 0cf876f509be651f1f5f3f238cf9f0fa6119f778
+  src/polymarket_clob/models/notification.py:
+    id: "159206443723"
+    last_write_checksum: sha1:fb2c2cffb2d1dd669307d3772584c53b6792c9fc
+    pristine_git_object: 24daaf9861d9d7152709edbf4f83d12e093a7e30
+  src/polymarket_clob/models/openorder.py:
+    id: d4be02513587
+    last_write_checksum: sha1:302a4294fec309eb8f650a3d2315420844c076e8
+    pristine_git_object: a468cfc34c53f882ff312b02b9206bb7a1798b3a
+  src/polymarket_clob/models/order.py:
+    id: 38c2941739b9
+    last_write_checksum: sha1:aad16d6c1b40f698e34ac4bd44e5d00d9fb25b81
+    pristine_git_object: 00f20480246bfbf3c5acc255a9ebd68cf03f961d
+  src/polymarket_clob/models/orderbooksummary.py:
+    id: 0219c1fe7876
+    last_write_checksum: sha1:d1f3835d636b83747b13444c53c3096d6c42937f
+    pristine_git_object: 680cb7e4c916b57cdf4071a54ed780798b61bd9b
+  src/polymarket_clob/models/ordermarketcancelparams.py:
+    id: d23a16b1146b
+    last_write_checksum: sha1:1ad34e9defec30452f20397ef6fb86c7a56afdd3
+    pristine_git_object: 11f0a519e9b2152e87a68ea297505a98ce9b37a1
+  src/polymarket_clob/models/orderscoringresponse.py:
+    id: e844325251d9
+    last_write_checksum: sha1:96370ae641c6ef43ce0e561c502d257c9714e528
+    pristine_git_object: 966e42dc8507883c8ea0dc0f41aaf8865a1a5b83
+  src/polymarket_clob/models/ordersresponse.py:
+    id: 2ade9d95c268
+    last_write_checksum: sha1:e69f75f9dd5f632e37d34407b1e319fb67e3be24
+    pristine_git_object: a979efbd8c40ed12a2ebef81404fe6d95aac3e4a
+  src/polymarket_clob/models/ordersummary.py:
+    id: ee87065dbc0a
+    last_write_checksum: sha1:a41e4bb4ed65c55c878fb01c03e45e0f5b697cd8
+    pristine_git_object: 61189b6720636c332cacf8ef604a3bb9fb9428a2
+  src/polymarket_clob/models/paginatedcurrentreward.py:
+    id: daff0de6d06a
+    last_write_checksum: sha1:5e3d89a585749edd95fad4707477c86ba7d17a28
+    pristine_git_object: e1d7b7027f4ffba8f615085cf045ea2282c8b0e8
+  src/polymarket_clob/models/paginatedmarketreward.py:
+    id: 55bc9348a9e4
+    last_write_checksum: sha1:bb3498b41fe29cea5d43c74397bcc44fd6d8d049
+    pristine_git_object: 0b5e273f453596e78507be8978d937dbe732616d
+  src/polymarket_clob/models/paginatedmarkets.py:
+    id: ed5835e14df3
+    last_write_checksum: sha1:9d26c2c4dfc179c239a0bbcd16346b290a3d638c
+    pristine_git_object: 43d840f46384ed591b39e1bb1cabf6e304271001
+  src/polymarket_clob/models/paginatedmultimarketinfo.py:
+    id: 0178ecbc42f6
+    last_write_checksum: sha1:9ed521125cfcb78738adcffba70ee39d714eef48
+    pristine_git_object: 479586bd0224c5837cd3a2ecceaa1c4be321f7db
+  src/polymarket_clob/models/paginatedsimplifiedmarkets.py:
+    id: b25ec42e82a7
+    last_write_checksum: sha1:39de0f6959f315957575091c4e09bcb719038f63
+    pristine_git_object: 387574916d5a97b6c4e8d050d1a87e3cd6924160
+  src/polymarket_clob/models/paginateduserearnings.py:
+    id: 98daeedc9e7f
+    last_write_checksum: sha1:cc13bff94295f2fa1205b6afecebcb6a30fcfb92
+    pristine_git_object: 55edb017c8cc055daae9cd1b4b66d36931b4b1ca
+  src/polymarket_clob/models/paginateduserrewardsmarkets.py:
+    id: df28c20c5662
+    last_write_checksum: sha1:8bfd7e919b3e6c1f7b5348cc585d6b686747b646
+    pristine_git_object: ddb119364257abae4a98ebbc52516cb449f2b3a7
+  src/polymarket_clob/models/priceshistoryresponse.py:
+    id: bad852e01128
+    last_write_checksum: sha1:61e42961cd2b826ee19971214ec9d3c208af3673
+    pristine_git_object: 1c6d21a57898733a0fbc4f0b3da14d1beb12db3e
+  src/polymarket_clob/models/rebatedfees.py:
+    id: 309deb77a4b3
+    last_write_checksum: sha1:dc18197088f8d5915617e45fe0b186bb7ab49e70
+    pristine_git_object: 6aa30ab9c351a89c8516bc670622e3275a6ae536
+  src/polymarket_clob/models/rewards.py:
+    id: af0f659a1502
+    last_write_checksum: sha1:51ad0bd084ed5c4aaf7d216b9813a3efe0c798a1
+    pristine_git_object: 29c6c4a27c26de4988bf8ee4835e2ebb916a7287
+  src/polymarket_clob/models/rewardsconfig.py:
+    id: f3011a486032
+    last_write_checksum: sha1:587f36d4a1d02d93bedba776dc1052fb8014b089
+    pristine_git_object: 91dd5d01e419236a0e5a2018118feaf52c253f7a
+  src/polymarket_clob/models/rewardstoken.py:
+    id: cc4fa0e0df0e
+    last_write_checksum: sha1:cdc37e9038033cbe0118ba0ca855fc8109f7ee7d
+    pristine_git_object: 790aa773ec328ae6179d8ddc922a7c7eaea0a85a
+  src/polymarket_clob/models/security.py:
+    id: c95851fd851e
+    last_write_checksum: sha1:596a8cd003d07346e5fdf41bb823b1795778c25d
+    pristine_git_object: d419a7b1f535308e55d27c7ad0f8d34c8393bfd0
+  src/polymarket_clob/models/sendorder.py:
+    id: 97889db437d6
+    last_write_checksum: sha1:0c4ff08d98d9975c2aaa554a5f718a0fed4b94e0
+    pristine_git_object: 3a09c20eaee8471b00ae3df527180b3007796668
+  src/polymarket_clob/models/sendorderresponse.py:
+    id: 994fcc0dda1f
+    last_write_checksum: sha1:ab51ee6404d1dfd8d57e4f7948b016bce42ee4b6
+    pristine_git_object: 5ac799294f356a4dc2d11ab8428962733273a119
+  src/polymarket_clob/models/simplifiedmarket.py:
+    id: 4f6967c3c4ca
+    last_write_checksum: sha1:ee5e205ae3deea250df78d7fcdbf68b4be6fe17d
+    pristine_git_object: 1faa074bc8a57ebd5d94726110dd1657a1b6f93f
+  src/polymarket_clob/models/ticksize.py:
+    id: df89e831bb7d
+    last_write_checksum: sha1:4ee211dfab78526b9fa1d4740ed4c55c1526ec58
+    pristine_git_object: a5b149cca01931ab910bfd7dc06c148c6817fbca
+  src/polymarket_clob/models/token.py:
+    id: 268129b0c9dc
+    last_write_checksum: sha1:884ffd7040870969c26faf8cecac39e772e66e1c
+    pristine_git_object: 7c972d81c79419f4cae23bd96ffea08acc689cbf
+  src/polymarket_clob/models/totaluserearning.py:
+    id: 481c74e68254
+    last_write_checksum: sha1:198748bf92aad1f0deb33d9dd93ac7755e0d4adc
+    pristine_git_object: 44e3d4f9b9141f54c7162ed898454987456679ec
+  src/polymarket_clob/models/trade.py:
+    id: fe0f83945432
+    last_write_checksum: sha1:2457d9755de30d7404e16ed7f2a448dec0bfb8c0
+    pristine_git_object: 303e15831d521d83df7da8db08ac649bcd8502c9
+  src/polymarket_clob/models/tradesresponse.py:
+    id: 82ecae571e12
+    last_write_checksum: sha1:31e501662f3362f48520c8ef172a4fe064c91b67
+    pristine_git_object: 1b0d8c583d6e2138f0c54728f4ac775edf4f8eef
+  src/polymarket_clob/models/updatebalanceallowanceop.py:
+    id: 6dc46aff54e8
+    last_write_checksum: sha1:984a55b59a060eed123b45c9d3e188932a18769a
+    pristine_git_object: 2bfc4cb549c124e4fa5bc7940a38bcecf6825a1c
+  src/polymarket_clob/models/userearning.py:
+    id: a8b8000d7d31
+    last_write_checksum: sha1:5c6113f162762dcfd8edfede0d78977c3b8d31c7
+    pristine_git_object: 712107e86279b00750bc9d21ef219eec227fbf2a
+  src/polymarket_clob/models/userrewardsmarket.py:
+    id: c0daf5afbbf5
+    last_write_checksum: sha1:a3a51c2690676f1df0f22ae6457185f8d2fe448c
+    pristine_git_object: 7900cbee2c45c68c05bca232983b4da3edd8277c
+  src/polymarket_clob/notifications.py:
+    id: a21153f15be3
+    last_write_checksum: sha1:3d9619ecc79a4e5fe7b8d580e897234f4066e381
+    pristine_git_object: 22c800760bde1c1fb1e514f8971083ced3b933cb
+  src/polymarket_clob/py.typed:
+    id: b72f333e71ae
+    last_write_checksum: sha1:8efc425ffe830805ffcc0f3055871bdcdc542c60
+    pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
+  src/polymarket_clob/rebates.py:
+    id: 2dc1c2f68481
+    last_write_checksum: sha1:5db5456cb3a5875fb0c8c16acb2b1a37dbdfddb3
+    pristine_git_object: e515b9f39837bfa251e5d4c44d1bbdfd70ebaf7e
+  src/polymarket_clob/rewards_sdk.py:
+    id: f051633be4a3
+    last_write_checksum: sha1:9c4dbdd0b9d4eb9514749417a013bed7c80de27c
+    pristine_git_object: 11c3dc425575b5737b0adc058c273f434aec13d9
+  src/polymarket_clob/sdk.py:
+    id: 5fa9a3ad3f33
+    last_write_checksum: sha1:16adb9c97c867e39715447ee636ced6437ef33bf
+    pristine_git_object: 3afaf88514063aab70d970f2f004d28585d8db07
+  src/polymarket_clob/sdkconfiguration.py:
+    id: 761c640072ef
+    last_write_checksum: sha1:45b075504bd68eff01e34c6fc610ce8e0e903f98
+    pristine_git_object: 18fdeace44d1848883e2a951dbb6fd77f37aeb0f
+  src/polymarket_clob/trade_sdk.py:
+    id: 0be4d271d0ca
+    last_write_checksum: sha1:af47760bca46dfee7ae9844b1ab01664927039d4
+    pristine_git_object: 1009159a68ca859a4139c8cb6ea22f4985273892
+  src/polymarket_clob/types/__init__.py:
+    id: 1dede1b58f3c
+    last_write_checksum: sha1:140ebdd01a46f92ffc710c52c958c4eba3cf68ed
+    pristine_git_object: fc76fe0c5505e29859b5d2bb707d48fd27661b8c
+  src/polymarket_clob/types/basemodel.py:
+    id: fb4f8b115bd9
+    last_write_checksum: sha1:10d84aedeb9d35edfdadf2c3020caa1d24d8b584
+    pristine_git_object: a9a640a1a7048736383f96c67c6290c86bf536ee
+  src/polymarket_clob/utils/__init__.py:
+    id: 81d44f9bb80d
+    last_write_checksum: sha1:0f93d821f9cb3e061ea125d881bb6f61166738dd
+    pristine_git_object: aded7597c2bbc4e3fa7f555755d894671ac57741
+  src/polymarket_clob/utils/annotations.py:
+    id: 7c157548fcec
+    last_write_checksum: sha1:a4824ad65f730303e4e1e3ec1febf87b4eb46dbc
+    pristine_git_object: 12e0aa4f1151bb52474cc02e88397329b90703f6
+  src/polymarket_clob/utils/datetimes.py:
+    id: 14aa429110bc
+    last_write_checksum: sha1:c721e4123000e7dc61ec52b28a739439d9e17341
+    pristine_git_object: a6c52cd61bbe2d459046c940ce5e8c469f2f0664
+  src/polymarket_clob/utils/dynamic_imports.py:
+    id: 5c6c00c584a4
+    last_write_checksum: sha1:a1940c63feb8eddfd8026de53384baf5056d5dcc
+    pristine_git_object: 673edf82a97d0fea7295625d3e092ea369a36b79
+  src/polymarket_clob/utils/enums.py:
+    id: 1e4f31109b2c
+    last_write_checksum: sha1:bc8c3c1285ae09ba8a094ee5c3d9c7f41fa1284d
+    pristine_git_object: 3324e1bc2668c54c4d5f5a1a845675319757a828
+  src/polymarket_clob/utils/eventstreaming.py:
+    id: 0b17e0e231fa
+    last_write_checksum: sha1:620d78a8b4e3b854e08d136e02e40a01a786bd70
+    pristine_git_object: 3bdcd6d3d4fc772cb7f5fca8685dcdc8c85e13e8
+  src/polymarket_clob/utils/forms.py:
+    id: 98c5e9ac0fb3
+    last_write_checksum: sha1:0ca31459b99f761fcc6d0557a0a38daac4ad50f4
+    pristine_git_object: 1e550bd5c2c35d977ddc10f49d77c23cb12c158d
+  src/polymarket_clob/utils/headers.py:
+    id: 56f78858f691
+    last_write_checksum: sha1:7c6df233ee006332b566a8afa9ce9a245941d935
+    pristine_git_object: 37864cbbbc40d1a47112bbfdd3ba79568fc8818a
+  src/polymarket_clob/utils/logger.py:
+    id: 1da253983480
+    last_write_checksum: sha1:fca9b5a388f83bf5303a812eb95d9ec71f4da83d
+    pristine_git_object: 373495747cde2a3a3a0a2fcf5d41925276def58c
+  src/polymarket_clob/utils/metadata.py:
+    id: 45703bbaa9e4
+    last_write_checksum: sha1:e703e5cbb5255144aacf86898d1420529afaaff8
+    pristine_git_object: 5abddd588837ac297050ca3b543627faadb350a9
+  src/polymarket_clob/utils/queryparams.py:
+    id: 7a5871d454ae
+    last_write_checksum: sha1:b94c3f314fd3da0d1d215afc2731f48748e2aa59
+    pristine_git_object: c04e0db82b68eca041f2cb2614d748fbac80fd41
+  src/polymarket_clob/utils/requestbodies.py:
+    id: b94cbde4fc4a
+    last_write_checksum: sha1:41e2d2d2d3ecc394c8122ca4d4b85e1c3e03f054
+    pristine_git_object: 1de32b6d26f46590232f398fdba6ce0072f1659c
+  src/polymarket_clob/utils/retries.py:
+    id: 3b404f7be4a4
+    last_write_checksum: sha1:471372f5c5d1dd5583239c9cf3c75f1b636e5d87
+    pristine_git_object: af07d4e941007af4213c5ec9047ef8a2fca04e5e
+  src/polymarket_clob/utils/security.py:
+    id: 2d976f5d15ee
+    last_write_checksum: sha1:b28c9f68f8ecca53bceef4952dbdd8ab4c3b6a24
+    pristine_git_object: b201cf2ba285e233ed15c72daa16e6af072114a2
+  src/polymarket_clob/utils/serializers.py:
+    id: d2228450f87d
+    last_write_checksum: sha1:61009f2e4ef6613a1a5af813fe020373dae5a492
+    pristine_git_object: d2149f8b909cb96628db140ac3cddb1b1e981367
+  src/polymarket_clob/utils/unmarshal_json_response.py:
+    id: ef7a6f04ef14
+    last_write_checksum: sha1:1fd7ad9fa3832e19e2ab18e549a9b0f9eab43c9c
+    pristine_git_object: dc290ac3fcb573e70796ee24e9f8b0c11f3c4239
+  src/polymarket_clob/utils/url.py:
+    id: 29c8bbe19cf0
+    last_write_checksum: sha1:6479961baa90432ca25626f8e40a7bbc32e73b41
+    pristine_git_object: c78ccbae426ce6d385709d97ce0b1c2813ea2418
+  src/polymarket_clob/utils/values.py:
+    id: f3db0a3dba0e
+    last_write_checksum: sha1:acaa178a7c41ddd000f58cc691e4632d925b2553
+    pristine_git_object: dae01a44384ac3bc13ae07453a053bf6c898ebe3
+examples:
+  postOrder:
+    example:
+      requestBody:
+        application/json: {"order": {"maker": "0x1234567890123456789012345678901234567890", "signer": "0x1234567890123456789012345678901234567890", "tokenId": "0xabc123def456...", "makerAmount": "100000000", "takerAmount": "200000000", "side": "BUY", "expiration": "1735689600", "timestamp": "1735689600000", "metadata": "", "builder": "0x0000000000000000000000000000000000000000000000000000000000000000", "signature": "0x1234abcd...", "salt": 1234567890, "signatureType": 0}, "owner": "f4f247b7-4ac7-ff29-a152-04fda0a8755a", "orderType": "GTC", "deferExec": false}
+      responses:
+        "200":
+          application/json: {"success": true, "orderID": "0xabcdef1234567890abcdef1234567890abcdef12", "status": "matched", "makingAmount": "100000000", "takingAmount": "200000000", "transactionsHashes": ["0x1234567890abcdef1234567890abcdef12345678"], "errorMsg": ""}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+    live_order:
+      requestBody:
+        application/json: {"order": {"maker": "0x1234567890123456789012345678901234567890", "signer": "0x1234567890123456789012345678901234567890", "tokenId": "0xabc123def456...", "makerAmount": "100000000", "takerAmount": "200000000", "side": "BUY", "expiration": "1735689600", "timestamp": "1735689600000", "metadata": "", "builder": "0x0000000000000000000000000000000000000000000000000000000000000000", "signature": "0x1234abcd...", "salt": 1234567890, "signatureType": 1}, "owner": "f4f247b7-4ac7-ff29-a152-04fda0a8755a", "orderType": "GTC", "deferExec": false}
+      responses:
+        "200":
+          application/json: {"success": true, "orderID": "0xabcdef1234567890abcdef1234567890abcdef12", "status": "live", "makingAmount": "100000000", "takingAmount": "200000000", "errorMsg": ""}
+    matched_order:
+      requestBody:
+        application/json: {"order": {"maker": "0x1234567890123456789012345678901234567890", "signer": "0x1234567890123456789012345678901234567890", "tokenId": "0xabc123def456...", "makerAmount": "100000000", "takerAmount": "200000000", "side": "BUY", "expiration": "1735689600", "timestamp": "1735689600000", "metadata": "", "builder": "0x0000000000000000000000000000000000000000000000000000000000000000", "signature": "0x1234abcd...", "salt": 1234567890, "signatureType": 1}, "owner": "f4f247b7-4ac7-ff29-a152-04fda0a8755a", "orderType": "GTC", "deferExec": false}
+      responses:
+        "200":
+          application/json: {"success": true, "orderID": "0xabcdef1234567890abcdef1234567890abcdef12", "status": "matched", "makingAmount": "100000000", "takingAmount": "200000000", "transactionsHashes": ["0x1234567890abcdef1234567890abcdef12345678"], "tradeIDs": ["trade-123"], "errorMsg": ""}
+    delayed_order:
+      requestBody:
+        application/json: {"order": {"maker": "0x1234567890123456789012345678901234567890", "signer": "0x1234567890123456789012345678901234567890", "tokenId": "0xabc123def456...", "makerAmount": "100000000", "takerAmount": "200000000", "side": "BUY", "expiration": "1735689600", "timestamp": "1735689600000", "metadata": "", "builder": "0x0000000000000000000000000000000000000000000000000000000000000000", "signature": "0x1234abcd...", "salt": 1234567890, "signatureType": 1}, "owner": "f4f247b7-4ac7-ff29-a152-04fda0a8755a", "orderType": "GTC", "deferExec": false}
+      responses:
+        "200":
+          application/json: {"success": true, "orderID": "0xabcdef1234567890abcdef1234567890abcdef12", "status": "delayed", "makingAmount": "100000000", "takingAmount": "200000000", "errorMsg": ""}
+    invalid_payload:
+      requestBody:
+        application/json: {"order": {"maker": "0x1234567890123456789012345678901234567890", "signer": "0x1234567890123456789012345678901234567890", "tokenId": "0xabc123def456...", "makerAmount": "100000000", "takerAmount": "200000000", "side": "BUY", "expiration": "1735689600", "timestamp": "1735689600000", "metadata": "", "builder": "0x0000000000000000000000000000000000000000000000000000000000000000", "signature": "0x1234abcd...", "salt": 1234567890, "signatureType": 1}, "owner": "f4f247b7-4ac7-ff29-a152-04fda0a8755a", "orderType": "GTC", "deferExec": false}
+      responses:
+        "400":
+          application/json: {"error": "Invalid order payload"}
+        "500":
+          application/json: {"error": "Invalid order payload"}
+    owner_mismatch:
+      requestBody:
+        application/json: {"order": {"maker": "0x1234567890123456789012345678901234567890", "signer": "0x1234567890123456789012345678901234567890", "tokenId": "0xabc123def456...", "makerAmount": "100000000", "takerAmount": "200000000", "side": "BUY", "expiration": "1735689600", "timestamp": "1735689600000", "metadata": "", "builder": "0x0000000000000000000000000000000000000000000000000000000000000000", "signature": "0x1234abcd...", "salt": 1234567890, "signatureType": 1}, "owner": "f4f247b7-4ac7-ff29-a152-04fda0a8755a", "orderType": "GTC", "deferExec": false}
+      responses:
+        "400":
+          application/json: {"error": "the order owner has to be the owner of the API KEY"}
+        "500":
+          application/json: {"error": "the order owner has to be the owner of the API KEY"}
+    signer_mismatch:
+      requestBody:
+        application/json: {"order": {"maker": "0x1234567890123456789012345678901234567890", "signer": "0x1234567890123456789012345678901234567890", "tokenId": "0xabc123def456...", "makerAmount": "100000000", "takerAmount": "200000000", "side": "BUY", "expiration": "1735689600", "timestamp": "1735689600000", "metadata": "", "builder": "0x0000000000000000000000000000000000000000000000000000000000000000", "signature": "0x1234abcd...", "salt": 1234567890, "signatureType": 1}, "owner": "f4f247b7-4ac7-ff29-a152-04fda0a8755a", "orderType": "GTC", "deferExec": false}
+      responses:
+        "400":
+          application/json: {"error": "the order signer address has to be the address of the API KEY"}
+        "500":
+          application/json: {"error": "the order signer address has to be the address of the API KEY"}
+    banned_address:
+      requestBody:
+        application/json: {"order": {"maker": "0x1234567890123456789012345678901234567890", "signer": "0x1234567890123456789012345678901234567890", "tokenId": "0xabc123def456...", "makerAmount": "100000000", "takerAmount": "200000000", "side": "BUY", "expiration": "1735689600", "timestamp": "1735689600000", "metadata": "", "builder": "0x0000000000000000000000000000000000000000000000000000000000000000", "signature": "0x1234abcd...", "salt": 1234567890, "signatureType": 1}, "owner": "f4f247b7-4ac7-ff29-a152-04fda0a8755a", "orderType": "GTC", "deferExec": false}
+      responses:
+        "400":
+          application/json: {"error": "'0x1234...' address banned"}
+        "500":
+          application/json: {"error": "'0x1234...' address banned"}
+    closed_only_mode:
+      requestBody:
+        application/json: {"order": {"maker": "0x1234567890123456789012345678901234567890", "signer": "0x1234567890123456789012345678901234567890", "tokenId": "0xabc123def456...", "makerAmount": "100000000", "takerAmount": "200000000", "side": "BUY", "expiration": "1735689600", "timestamp": "1735689600000", "metadata": "", "builder": "0x0000000000000000000000000000000000000000000000000000000000000000", "signature": "0x1234abcd...", "salt": 1234567890, "signatureType": 1}, "owner": "f4f247b7-4ac7-ff29-a152-04fda0a8755a", "orderType": "GTC", "deferExec": false}
+      responses:
+        "400":
+          application/json: {"error": "'0x1234...' address in closed only mode"}
+        "500":
+          application/json: {"error": "'0x1234...' address in closed only mode"}
+    invalid_order:
+      requestBody:
+        application/json: {"order": {"maker": "0x1234567890123456789012345678901234567890", "signer": "0x1234567890123456789012345678901234567890", "tokenId": "0xabc123def456...", "makerAmount": "100000000", "takerAmount": "200000000", "side": "BUY", "expiration": "1735689600", "timestamp": "1735689600000", "metadata": "", "builder": "0x0000000000000000000000000000000000000000000000000000000000000000", "signature": "0x1234abcd...", "salt": 1234567890, "signatureType": 1}, "owner": "f4f247b7-4ac7-ff29-a152-04fda0a8755a", "orderType": "GTC", "deferExec": false}
+      responses:
+        "400":
+          application/json: {"error": "order 0xabc... is invalid. Price (100) breaks minimum tick size rule: 0.1"}
+        "500":
+          application/json: {"error": "order 0xabc... is invalid. Price (100) breaks minimum tick size rule: 0.1"}
+  cancelOrder:
+    speakeasy-default-cancel-order:
+      requestBody:
+        application/json: {"orderID": "0xabcdef1234567890abcdef1234567890abcdef12"}
+      responses:
+        "200":
+          application/json: {"canceled": ["0xabcdef1234567890abcdef1234567890abcdef12"], "not_canceled": {"0xabcdef1234567890abcdef1234567890abcdef12": "Order not found or already canceled"}}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+    canceled:
+      requestBody:
+        application/json: {"orderID": "0xabcdef1234567890abcdef1234567890abcdef12"}
+      responses:
+        "200":
+          application/json: {"canceled": ["0xabcdef1234567890abcdef1234567890abcdef12"], "not_canceled": {}}
+    not_canceled:
+      requestBody:
+        application/json: {"orderID": "0xabcdef1234567890abcdef1234567890abcdef12"}
+      responses:
+        "200":
+          application/json: {"canceled": [], "not_canceled": {"0xabcdef1234567890abcdef1234567890abcdef12": "Order not found or already canceled"}}
+    invalid_order_id:
+      requestBody:
+        application/json: {"orderID": "0xabcdef1234567890abcdef1234567890abcdef12"}
+      responses:
+        "400":
+          application/json: {"error": "Invalid orderID"}
+        "500":
+          application/json: {"error": "Invalid orderID"}
+    invalid_payload:
+      requestBody:
+        application/json: {"orderID": "0xabcdef1234567890abcdef1234567890abcdef12"}
+      responses:
+        "400":
+          application/json: {"error": "Invalid order payload"}
+        "500":
+          application/json: {"error": "Invalid order payload"}
+  postOrders:
+    example:
+      requestBody:
+        application/json: [{"order": {"maker": "0x1234567890123456789012345678901234567890", "signer": "0x1234567890123456789012345678901234567890", "tokenId": "0xabc123def456...", "makerAmount": "100000000", "takerAmount": "200000000", "side": "BUY", "expiration": "1735689600", "timestamp": "1735689600000", "metadata": "", "builder": "0x0000000000000000000000000000000000000000000000000000000000000000", "signature": "0x1234abcd...", "salt": 1234567890, "signatureType": 0}, "owner": "f4f247b7-4ac7-ff29-a152-04fda0a8755a", "orderType": "GTC", "deferExec": false}, {"order": {"maker": "0x1234567890123456789012345678901234567890", "signer": "0x1234567890123456789012345678901234567890", "tokenId": "0xdef456abc789...", "makerAmount": "200000000", "takerAmount": "100000000", "side": "SELL", "expiration": "1735689600", "timestamp": "1735689600000", "metadata": "", "builder": "0x0000000000000000000000000000000000000000000000000000000000000000", "signature": "0x5678efgh...", "salt": 1234567891, "signatureType": 0}, "owner": "f4f247b7-4ac7-ff29-a152-04fda0a8755a", "orderType": "GTC", "deferExec": false}]
+      responses:
+        "200":
+          application/json: [{"success": true, "orderID": "0xabcdef1234567890abcdef1234567890abcdef12", "status": "matched", "makingAmount": "100000000", "takingAmount": "200000000", "transactionsHashes": ["0x1234567890abcdef1234567890abcdef12345678"], "errorMsg": ""}]
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+    mixed_results:
+      requestBody:
+        application/json: []
+      responses:
+        "200":
+          application/json: [{"success": true, "orderID": "0xabcdef1234567890abcdef1234567890abcdef12", "status": "live", "makingAmount": "100000000", "takingAmount": "200000000", "errorMsg": ""}, {"success": true, "orderID": "0xfedcba0987654321fedcba0987654321fedcba09", "status": "matched", "makingAmount": "200000000", "takingAmount": "100000000", "transactionsHashes": ["0x1234567890abcdef1234567890abcdef12345678"], "tradeIDs": ["trade-123"], "errorMsg": ""}, {"success": false, "orderID": "", "status": "delayed", "errorMsg": "Rate limit exceeded for tokenId: 0xdef456abc789..."}]
+    invalid_payload:
+      requestBody:
+        application/json: [{"order": {"maker": "0x1234567890123456789012345678901234567890", "signer": "0x1234567890123456789012345678901234567890", "tokenId": "0xabc123def456...", "makerAmount": "100000000", "takerAmount": "200000000", "side": "BUY", "expiration": "1735689600", "timestamp": "1735689600000", "metadata": "", "builder": "0x0000000000000000000000000000000000000000000000000000000000000000", "signature": "0x1234abcd...", "salt": 1234567890, "signatureType": 2}, "owner": "f4f247b7-4ac7-ff29-a152-04fda0a8755a", "orderType": "GTC", "deferExec": false}]
+      responses:
+        "400":
+          application/json: {"error": "Invalid order payload"}
+        "500":
+          application/json: {"error": "Invalid order payload"}
+    empty_payload:
+      requestBody:
+        application/json: []
+      responses:
+        "400":
+          application/json: {"error": "Invalid order payload"}
+        "500":
+          application/json: {"error": "Invalid order payload"}
+    too_many_orders:
+      requestBody:
+        application/json: [{"order": {"maker": "0x1234567890123456789012345678901234567890", "signer": "0x1234567890123456789012345678901234567890", "tokenId": "0xabc123def456...", "makerAmount": "100000000", "takerAmount": "200000000", "side": "BUY", "expiration": "1735689600", "timestamp": "1735689600000", "metadata": "", "builder": "0x0000000000000000000000000000000000000000000000000000000000000000", "signature": "0x1234abcd...", "salt": 1234567890, "signatureType": 2}, "owner": "f4f247b7-4ac7-ff29-a152-04fda0a8755a", "orderType": "GTC", "deferExec": false}]
+      responses:
+        "400":
+          application/json: {"error": "Too many orders in payload: 20, max allowed: 15"}
+        "500":
+          application/json: {"error": "Too many orders in payload: 20, max allowed: 15"}
+    owner_mismatch:
+      requestBody:
+        application/json: [{"order": {"maker": "0x1234567890123456789012345678901234567890", "signer": "0x1234567890123456789012345678901234567890", "tokenId": "0xabc123def456...", "makerAmount": "100000000", "takerAmount": "200000000", "side": "BUY", "expiration": "1735689600", "timestamp": "1735689600000", "metadata": "", "builder": "0x0000000000000000000000000000000000000000000000000000000000000000", "signature": "0x1234abcd...", "salt": 1234567890, "signatureType": 2}, "owner": "f4f247b7-4ac7-ff29-a152-04fda0a8755a", "orderType": "GTC", "deferExec": false}]
+      responses:
+        "400":
+          application/json: {"error": "the order owner has to be the owner of the API KEY"}
+        "500":
+          application/json: {"error": "the order owner has to be the owner of the API KEY"}
+    signer_mismatch:
+      requestBody:
+        application/json: [{"order": {"maker": "0x1234567890123456789012345678901234567890", "signer": "0x1234567890123456789012345678901234567890", "tokenId": "0xabc123def456...", "makerAmount": "100000000", "takerAmount": "200000000", "side": "BUY", "expiration": "1735689600", "timestamp": "1735689600000", "metadata": "", "builder": "0x0000000000000000000000000000000000000000000000000000000000000000", "signature": "0x1234abcd...", "salt": 1234567890, "signatureType": 2}, "owner": "f4f247b7-4ac7-ff29-a152-04fda0a8755a", "orderType": "GTC", "deferExec": false}]
+      responses:
+        "400":
+          application/json: {"error": "the order signer address has to be the address of the API KEY"}
+        "500":
+          application/json: {"error": "the order signer address has to be the address of the API KEY"}
+    banned_address:
+      requestBody:
+        application/json: []
+      responses:
+        "400":
+          application/json: {"error": "'0x1234...' address banned"}
+        "500":
+          application/json: {"error": "'0x1234...' address banned"}
+    closed_only_mode:
+      requestBody:
+        application/json: []
+      responses:
+        "400":
+          application/json: {"error": "'0x1234...' address in closed only mode"}
+        "500":
+          application/json: {"error": "'0x1234...' address in closed only mode"}
+  cancelOrders:
+    speakeasy-default-cancel-orders:
+      requestBody:
+        application/json: []
+      responses:
+        "200":
+          application/json: {"canceled": ["0xabcdef1234567890abcdef1234567890abcdef12"], "not_canceled": {"0xabcdef1234567890abcdef1234567890abcdef12": "Order not found or already canceled"}}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+    all_canceled:
+      requestBody:
+        application/json: ["<value 1>", "<value 2>", "<value 3>"]
+      responses:
+        "200":
+          application/json: {"canceled": ["0xabcdef1234567890abcdef1234567890abcdef12", "0xfedcba0987654321fedcba0987654321fedcba09", "0x1234567890abcdef1234567890abcdef12345678"], "not_canceled": {}}
+    mixed:
+      requestBody:
+        application/json: ["<value 1>", "<value 2>"]
+      responses:
+        "200":
+          application/json: {"canceled": ["0xabcdef1234567890abcdef1234567890abcdef12", "0xfedcba0987654321fedcba0987654321fedcba09"], "not_canceled": {"0x1234567890abcdef1234567890abcdef12345678": "Order already matched"}}
+    partial:
+      requestBody:
+        application/json: []
+      responses:
+        "200":
+          application/json: {"canceled": ["0xabcdef1234567890abcdef1234567890abcdef12"], "not_canceled": {"0xfedcba0987654321fedcba0987654321fedcba09": "Order not found", "0x1234567890abcdef1234567890abcdef12345678": "Order already canceled"}}
+    invalid_order_id:
+      requestBody:
+        application/json: ["<value 1>", "<value 2>", "<value 3>"]
+      responses:
+        "400":
+          application/json: {"error": "Invalid orderID"}
+        "500":
+          application/json: {"error": "Invalid orderID"}
+    invalid_payload:
+      requestBody:
+        application/json: []
+      responses:
+        "400":
+          application/json: {"error": "Invalid order payload"}
+        "500":
+          application/json: {"error": "Invalid order payload"}
+    too_many_orders:
+      requestBody:
+        application/json: ["<value 1>", "<value 2>"]
+      responses:
+        "400":
+          application/json: {"error": "Too many orders in payload, max allowed: 3000"}
+        "500":
+          application/json: {"error": "Too many orders in payload, max allowed: 3000"}
+  getOrders:
+    speakeasy-default-get-orders:
+      parameters:
+        query:
+          id: "0xabcdef1234567890abcdef1234567890abcdef12"
+          market: "0x0000000000000000000000000000000000000000000000000000000000000001"
+          asset_id: "0xabc123def456..."
+          next_cursor: "MA=="
+      responses:
+        "200":
+          application/json: {"limit": 100, "next_cursor": "MTAw", "count": 2, "data": []}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+    example:
+      parameters:
+        query:
+          id: "0xabcdef1234567890abcdef1234567890abcdef12"
+          market: "0x0000000000000000000000000000000000000000000000000000000000000001"
+          asset_id: "0xabc123def456..."
+          next_cursor: "MA=="
+      responses:
+        "200":
+          application/json: {"limit": 100, "next_cursor": "MTAw", "count": 2, "data": [{"id": "0xabcdef1234567890abcdef1234567890abcdef12", "status": "ORDER_STATUS_LIVE", "owner": "f4f247b7-4ac7-ff29-a152-04fda0a8755a", "maker_address": "0x1234567890123456789012345678901234567890", "market": "0x0000000000000000000000000000000000000000000000000000000000000001", "asset_id": "0xabc123def456...", "side": "BUY", "original_size": "100000000", "size_matched": "0", "price": "0.5", "outcome": "YES", "expiration": "1735689600", "order_type": "GTC", "associate_trades": [], "created_at": 1700000000}, {"id": "0xfedcba0987654321fedcba0987654321fedcba09", "status": "ORDER_STATUS_LIVE", "owner": "f4f247b7-4ac7-ff29-a152-04fda0a8755a", "maker_address": "0x1234567890123456789012345678901234567890", "market": "0x0000000000000000000000000000000000000000000000000000000000000002", "asset_id": "0xdef456abc789...", "side": "SELL", "original_size": "200000000", "size_matched": "50000000", "price": "0.75", "outcome": "NO", "expiration": "1735689600", "order_type": "GTC", "associate_trades": ["trade-123"], "created_at": 1700000001}]}
+  getOrder:
+    speakeasy-default-get-order:
+      parameters:
+        path:
+          orderID: "0x0000000000000000000000000000000000000000000000000000000000000001"
+      responses:
+        "200":
+          application/json: {"id": "0xabcdef1234567890abcdef1234567890abcdef12", "status": "ORDER_STATUS_CANCELED_MARKET_RESOLVED", "owner": "f4f247b7-4ac7-ff29-a152-04fda0a8755a", "maker_address": "0x1234567890123456789012345678901234567890", "market": "0x0000000000000000000000000000000000000000000000000000000000000001", "asset_id": "0xabc123def456...", "side": "BUY", "original_size": "100000000", "size_matched": "0", "price": "0.5", "outcome": "YES", "expiration": "1735689600", "order_type": "GTC", "associate_trades": ["trade-123"], "created_at": 1700000000}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  cancelAllOrders:
+    canceled:
+      responses:
+        "200":
+          application/json: {"canceled": ["0xabcdef1234567890abcdef1234567890abcdef12", "0xfedcba0987654321fedcba0987654321fedcba09"], "not_canceled": {}}
+    mixed:
+      responses:
+        "200":
+          application/json: {"canceled": ["0xabcdef1234567890abcdef1234567890abcdef12"], "not_canceled": {"0xfedcba0987654321fedcba0987654321fedcba09": "Order already matched"}}
+    no_orders:
+      responses:
+        "200":
+          application/json: {"canceled": [], "not_canceled": {}}
+    speakeasy-default-cancel-all-orders:
+      responses:
+        "200":
+          application/json: {"canceled": ["0xabcdef1234567890abcdef1234567890abcdef12"], "not_canceled": {"0xabcdef1234567890abcdef1234567890abcdef12": "Order not found or already canceled"}}
+        "401":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  cancelMarketOrders:
+    speakeasy-default-cancel-market-orders:
+      requestBody:
+        application/json: {"market": "0x0000000000000000000000000000000000000000000000000000000000000001", "asset_id": "0xabc123def456..."}
+      responses:
+        "200":
+          application/json: {"canceled": ["0xabcdef1234567890abcdef1234567890abcdef12"], "not_canceled": {"0xabcdef1234567890abcdef1234567890abcdef12": "Order not found or already canceled"}}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+    canceled:
+      requestBody:
+        application/json: {"market": "0x0000000000000000000000000000000000000000000000000000000000000001", "asset_id": "0xabc123def456..."}
+      responses:
+        "200":
+          application/json: {"canceled": ["0xabcdef1234567890abcdef1234567890abcdef12", "0xfedcba0987654321fedcba0987654321fedcba09"], "not_canceled": {}}
+    mixed:
+      requestBody:
+        application/json: {"market": "0x0000000000000000000000000000000000000000000000000000000000000001", "asset_id": "0xabc123def456..."}
+      responses:
+        "200":
+          application/json: {"canceled": ["0xabcdef1234567890abcdef1234567890abcdef12"], "not_canceled": {"0xfedcba0987654321fedcba0987654321fedcba09": "Order already matched"}}
+    no_orders:
+      requestBody:
+        application/json: {"market": "0x0000000000000000000000000000000000000000000000000000000000000001", "asset_id": "0xabc123def456..."}
+      responses:
+        "200":
+          application/json: {"canceled": [], "not_canceled": {}}
+  sendHeartbeat:
+    speakeasy-default-send-heartbeat:
+      responses:
+        "200":
+          application/json: {"status": "ok"}
+        "401":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  sendHeartbeatV1:
+    first_heartbeat:
+      requestBody:
+        application/json: {"heartbeat_id": ""}
+      responses:
+        "200":
+          application/json: {"heartbeat_id": "550e8400-e29b-41d4-a716-446655440000"}
+        "400":
+          application/json: {"error": "Invalid Heartbeat ID", "heartbeat_id": "550e8400-e29b-41d4-a716-446655440000"}
+        "401":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+    subsequent_heartbeat:
+      requestBody:
+        application/json: {"heartbeat_id": "550e8400-e29b-41d4-a716-446655440000"}
+      responses:
+        "200":
+          application/json: {"heartbeat_id": "550e8400-e29b-41d4-a716-446655440000"}
+        "400":
+          application/json: {"error": "Invalid Heartbeat ID", "heartbeat_id": "550e8400-e29b-41d4-a716-446655440000"}
+        "401":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+    speakeasy-default-send-heartbeat-v1:
+      requestBody:
+        application/json: {"heartbeat_id": "550e8400-e29b-41d4-a716-446655440000"}
+      responses:
+        "200":
+          application/json: {"heartbeat_id": "550e8400-e29b-41d4-a716-446655440000"}
+        "400":
+          application/json: {"error": "Invalid Heartbeat ID", "heartbeat_id": "550e8400-e29b-41d4-a716-446655440000"}
+        "401":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  getOrderScoring:
+    speakeasy-default-get-order-scoring:
+      parameters:
+        query:
+          order_id: "0xabcdef1234567890abcdef1234567890abcdef1234567890abcdef1234567890"
+      responses:
+        "200":
+          application/json: {"scoring": true}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+    scoring:
+      parameters:
+        query:
+          order_id: "0xabcdef1234567890abcdef1234567890abcdef1234567890abcdef1234567890"
+      responses:
+        "200":
+          application/json: {"scoring": true}
+    not_scoring:
+      parameters:
+        query:
+          order_id: "0xabcdef1234567890abcdef1234567890abcdef1234567890abcdef1234567890"
+      responses:
+        "200":
+          application/json: {"scoring": false}
+  getOrdersScoring:
+    speakeasy-default-get-orders-scoring:
+      parameters:
+        query:
+          order_ids: ["0xabcdef1234567890abcdef1234567890abcdef1234567890abcdef1234567890", "0x1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef"]
+      responses:
+        "200":
+          application/json: {"0xabcdef1234567890abcdef1234567890abcdef1234567890abcdef1234567890": true, "0x1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef": false}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+    invalid_payload:
+      parameters:
+        query:
+          order_ids: ["0xabcdef1234567890abcdef1234567890abcdef1234567890abcdef1234567890", "0x1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef"]
+      responses:
+        "400":
+          application/json: {"error": "Invalid payload"}
+        "500":
+          application/json: {"error": "Invalid payload"}
+    invalid_order_id:
+      parameters:
+        query:
+          order_ids: ["0xabcdef1234567890abcdef1234567890abcdef1234567890abcdef1234567890", "0x1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef"]
+      responses:
+        "400":
+          application/json: {"error": "Invalid orderID"}
+        "500":
+          application/json: {"error": "Invalid orderID"}
+  postOrdersScoring:
+    speakeasy-default-post-orders-scoring:
+      requestBody:
+        application/json: []
+      responses:
+        "200":
+          application/json: {"0xabcdef1234567890abcdef1234567890abcdef1234567890abcdef1234567890": true, "0x1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef": false}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+    invalid_payload:
+      requestBody:
+        application/json: ["<value 1>", "<value 2>"]
+      responses:
+        "400":
+          application/json: {"error": "Invalid payload"}
+        "500":
+          application/json: {"error": "Invalid payload"}
+    invalid_order_id:
+      requestBody:
+        application/json: []
+      responses:
+        "400":
+          application/json: {"error": "Invalid orderID"}
+        "500":
+          application/json: {"error": "Invalid orderID"}
+  getTrades:
+    speakeasy-default-get-trades:
+      parameters:
+        query:
+          id: "trade-123"
+          maker_address: "0x1234567890123456789012345678901234567890"
+          market: "0x0000000000000000000000000000000000000000000000000000000000000001"
+          asset_id: "15871154585880608648532107628464183779895785213830018178010423617714102767076"
+          before: "1700000000"
+          after: "1600000000"
+          next_cursor: "MA=="
+      responses:
+        "200":
+          application/json: {"limit": 100, "next_cursor": "MTAw", "count": 2, "data": []}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+    example:
+      parameters:
+        query:
+          id: "trade-123"
+          maker_address: "0x1234567890123456789012345678901234567890"
+          market: "0x0000000000000000000000000000000000000000000000000000000000000001"
+          asset_id: "15871154585880608648532107628464183779895785213830018178010423617714102767076"
+          before: "1700000000"
+          after: "1600000000"
+          next_cursor: "MA=="
+      responses:
+        "200":
+          application/json: {"limit": 100, "next_cursor": "MTAw", "count": 2, "data": [{"id": "trade-123", "taker_order_id": "0xabcdef1234567890abcdef1234567890abcdef12", "market": "0x0000000000000000000000000000000000000000000000000000000000000001", "asset_id": "15871154585880608648532107628464183779895785213830018178010423617714102767076", "side": "BUY", "size": "100000000", "fee_rate_bps": "30", "price": "0.5", "status": "TRADE_STATUS_CONFIRMED", "match_time": "1700000000", "last_update": "1700000000", "outcome": "YES", "bucket_index": 0, "owner": "f4f247b7-4ac7-ff29-a152-04fda0a8755a", "maker_address": "0x1234567890123456789012345678901234567890", "transaction_hash": "0x1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef", "maker_orders": [], "trader_side": "TAKER"}]}
+  getBuilderTrades:
+    speakeasy-default-get-builder-trades:
+      parameters:
+        query:
+          id: "trade-123"
+          builder: "0199bfa0-f4c1-7a98-9c2b-b29cc6d39e10"
+          market: "0x0000000000000000000000000000000000000000000000000000000000000001"
+          asset_id: "15871154585880608648532107628464183779895785213830018178010423617714102767076"
+          before: "1700000000"
+          after: "1600000000"
+          next_cursor: "MA=="
+      responses:
+        "200":
+          application/json: {"limit": 300, "next_cursor": "MzAw", "count": 2, "data": []}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+    example:
+      parameters:
+        query:
+          id: "trade-123"
+          builder: "0199bfa0-f4c1-7a98-9c2b-b29cc6d39e10"
+          market: "0x0000000000000000000000000000000000000000000000000000000000000001"
+          asset_id: "15871154585880608648532107628464183779895785213830018178010423617714102767076"
+          before: "1700000000"
+          after: "1600000000"
+          next_cursor: "MA=="
+      responses:
+        "200":
+          application/json: {"limit": 300, "next_cursor": "MzAw", "count": 2, "data": [{"id": "trade-123", "tradeType": "TAKER", "takerOrderHash": "0xabcdef1234567890abcdef1234567890abcdef12", "builder": "0199bfa0-f4c1-7a98-9c2b-b29cc6d39e10", "market": "0x0000000000000000000000000000000000000000000000000000000000000001", "assetId": "15871154585880608648532107628464183779895785213830018178010423617714102767076", "side": "BUY", "size": "100000000", "sizeUsdc": "50000000", "price": "0.5", "status": "TRADE_STATUS_CONFIRMED", "outcome": "YES", "outcomeIndex": 0, "owner": "f4f247b7-4ac7-ff29-a152-04fda0a8755a", "maker": "0x1234567890123456789012345678901234567890", "transactionHash": "0x1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef", "matchTime": "1700000000", "bucketIndex": 0, "fee": "300000", "feeUsdc": "150000", "createdAt": "2024-01-01T00:00:00Z", "updatedAt": "2024-01-01T00:00:00Z"}]}
+  getTime:
+    speakeasy-default-get-time:
+      responses:
+        "200":
+          application/json: 904629
+        "400":
+          application/json: {"error": "<value>"}
+  getMidpoint:
+    speakeasy-default-get-midpoint:
+      parameters:
+        query:
+          token_id: "0xabc123def456..."
+      responses:
+        "200":
+          application/json: {"mid_price": "0.45"}
+        "400":
+          application/json: {"error": "<value>"}
+  getMidpointsGet:
+    speakeasy-default-get-midpoints-get:
+      parameters:
+        query:
+          token_ids: "0xabc123...,0xdef456..."
+      responses:
+        "200":
+          application/json: {"key": "<value>", "key1": "<value>"}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  getMidpointsPost:
+    speakeasy-default-get-midpoints-post:
+      requestBody:
+        application/json: []
+      responses:
+        "200":
+          application/json: {"key": "<value>", "key1": "<value>", "key2": "<value>"}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  getSpread:
+    speakeasy-default-get-spread:
+      parameters:
+        query:
+          token_id: "0xabc123def456..."
+      responses:
+        "200":
+          application/json: {"spread": "0.02"}
+        "400":
+          application/json: {"error": "<value>"}
+  getSpreads:
+    speakeasy-default-get-spreads:
+      requestBody:
+        application/json: [{"token_id": "0xabc123def456...", "side": "BUY"}]
+      responses:
+        "200":
+          application/json: {"key": "<value>"}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  getLastTradePrice:
+    speakeasy-default-get-last-trade-price:
+      parameters:
+        query:
+          token_id: "0xabc123def456..."
+      responses:
+        "200":
+          application/json: {"price": "0.45", "side": "BUY"}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  getLastTradesPricesGet:
+    speakeasy-default-get-last-trades-prices-get:
+      parameters:
+        query:
+          token_ids: "0xabc123...,0xdef456..."
+      responses:
+        "200":
+          application/json: [{"token_id": "0xabc123def456...", "price": "0.45", "side": "BUY"}]
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+    invalid_payload:
+      parameters:
+        query:
+          token_ids: "0xabc123...,0xdef456..."
+      responses:
+        "400":
+          application/json: {"error": "Invalid payload"}
+        "500":
+          application/json: {"error": "Invalid payload"}
+    exceeds_limit:
+      parameters:
+        query:
+          token_ids: "0xabc123...,0xdef456..."
+      responses:
+        "400":
+          application/json: {"error": "Payload exceeds the limit"}
+        "500":
+          application/json: {"error": "Payload exceeds the limit"}
+  getLastTradesPricesPost:
+    speakeasy-default-get-last-trades-prices-post:
+      requestBody:
+        application/json: [{"token_id": "0xabc123def456...", "side": "BUY"}]
+      responses:
+        "200":
+          application/json: [{"token_id": "0xabc123def456...", "price": "0.45", "side": "BUY"}]
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+    invalid_payload:
+      requestBody:
+        application/json: [{"token_id": "0xabc123def456...", "side": "BUY"}]
+      responses:
+        "400":
+          application/json: {"error": "Invalid payload"}
+        "500":
+          application/json: {"error": "Invalid payload"}
+    exceeds_limit:
+      requestBody:
+        application/json: []
+      responses:
+        "400":
+          application/json: {"error": "Payload exceeds the limit"}
+        "500":
+          application/json: {"error": "Payload exceeds the limit"}
+  getFeeRate:
+    speakeasy-default-get-fee-rate:
+      parameters:
+        query:
+          token_id: "0xabc123def456..."
+      responses:
+        "200":
+          application/json: {"base_fee": 30}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  getFeeRateByPath:
+    speakeasy-default-get-fee-rate-by-path:
+      parameters:
+        path:
+          token_id: "0xabc123def456..."
+      responses:
+        "200":
+          application/json: {"base_fee": 30}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  getTickSize:
+    speakeasy-default-get-tick-size:
+      parameters:
+        query:
+          token_id: "0xabc123def456..."
+      responses:
+        "200":
+          application/json: {"minimum_tick_size": 0.01}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  getTickSizeByPath:
+    speakeasy-default-get-tick-size-by-path:
+      parameters:
+        path:
+          token_id: "0xabc123def456..."
+      responses:
+        "200":
+          application/json: {"minimum_tick_size": 0.01}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  getNegRisk:
+    speakeasy-default-get-neg-risk:
+      parameters:
+        query:
+          token_id: "0xabc123def456..."
+      responses:
+        "200":
+          application/json: {"neg_risk": false}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  getNegRiskByPath:
+    speakeasy-default-get-neg-risk-by-path:
+      parameters:
+        path:
+          token_id: "0xabc123def456..."
+      responses:
+        "200":
+          application/json: {"neg_risk": false}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  getPrice:
+    speakeasy-default-get-price:
+      parameters:
+        query:
+          token_id: "0xabc123def456..."
+          side: "BUY"
+      responses:
+        "200":
+          application/json: {"price": 0.45}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+    invalid_token_id:
+      parameters:
+        query:
+          token_id: "0xabc123def456..."
+          side: "BUY"
+      responses:
+        "400":
+          application/json: {"error": "Invalid token id"}
+        "500":
+          application/json: {"error": "Invalid token id"}
+    invalid_side:
+      parameters:
+        query:
+          token_id: "0xabc123def456..."
+          side: "BUY"
+      responses:
+        "400":
+          application/json: {"error": "Invalid side"}
+        "500":
+          application/json: {"error": "Invalid side"}
+  getPricesGet:
+    speakeasy-default-get-prices-get:
+      parameters:
+        query:
+          token_ids: "0xabc123...,0xdef456..."
+          sides: "BUY,SELL"
+      responses:
+        "200":
+          application/json: {"key": {"key": 7746.51, "key1": 3693.77, "key2": 1572.22}, "key1": {}}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+    invalid_payload:
+      parameters:
+        query:
+          token_ids: "0xabc123...,0xdef456..."
+          sides: "BUY,SELL"
+      responses:
+        "400":
+          application/json: {"error": "Invalid payload"}
+        "500":
+          application/json: {"error": "Invalid payload"}
+    invalid_side:
+      parameters:
+        query:
+          token_ids: "0xabc123...,0xdef456..."
+          sides: "BUY,SELL"
+      responses:
+        "400":
+          application/json: {"error": "Invalid side"}
+        "500":
+          application/json: {"error": "Invalid side"}
+  getPricesPost:
+    speakeasy-default-get-prices-post:
+      requestBody:
+        application/json: []
+      responses:
+        "200":
+          application/json: {"key": {"key": 8314.59, "key1": 6239.91}, "key1": {}}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+    invalid_payload:
+      requestBody:
+        application/json: [{"token_id": "0xabc123def456...", "side": "BUY"}]
+      responses:
+        "400":
+          application/json: {"error": "Invalid payload"}
+        "500":
+          application/json: {"error": "Invalid payload"}
+    invalid_side:
+      requestBody:
+        application/json: [{"token_id": "0xabc123def456...", "side": "BUY"}]
+      responses:
+        "400":
+          application/json: {"error": "Invalid side"}
+        "500":
+          application/json: {"error": "Invalid side"}
+  getBook:
+    speakeasy-default-get-book:
+      parameters:
+        query:
+          token_id: "0xabc123def456..."
+      responses:
+        "200":
+          application/json: {"market": "0x1234567890123456789012345678901234567890", "asset_id": "0xabc123def456...", "timestamp": "1234567890", "hash": "a1b2c3d4e5f6...", "bids": [{"price": "0.45", "size": "100"}], "asks": [{"price": "0.45", "size": "100"}], "min_order_size": "1", "tick_size": "0.01", "neg_risk": false, "last_trade_price": "0.45"}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  getBooksGet:
+    speakeasy-default-get-books-get:
+      parameters:
+        query:
+          token_ids: "0xabc123...,0xdef456..."
+      responses:
+        "200":
+          application/json: [{"market": "0x1234567890123456789012345678901234567890", "asset_id": "0xabc123def456...", "timestamp": "1234567890", "hash": "a1b2c3d4e5f6...", "bids": [{"price": "0.45", "size": "100"}], "asks": [{"price": "0.45", "size": "100"}], "min_order_size": "1", "tick_size": "0.01", "neg_risk": false, "last_trade_price": "0.45"}]
+        "400":
+          application/json: {"error": "<value>"}
+  getBooksPost:
+    speakeasy-default-get-books-post:
+      requestBody:
+        application/json: []
+      responses:
+        "200":
+          application/json: [{"market": "0x1234567890123456789012345678901234567890", "asset_id": "0xabc123def456...", "timestamp": "1234567890", "hash": "a1b2c3d4e5f6...", "bids": [{"price": "0.45", "size": "100"}], "asks": [{"price": "0.45", "size": "100"}], "min_order_size": "1", "tick_size": "0.01", "neg_risk": false, "last_trade_price": "0.45"}]
+        "400":
+          application/json: {"error": "<value>"}
+  getSimplifiedMarkets:
+    speakeasy-default-get-simplified-markets:
+      responses:
+        "200":
+          application/json: {}
+  getSamplingMarkets:
+    speakeasy-default-get-sampling-markets:
+      responses:
+        "200":
+          application/json: {}
+  getSamplingSimplifiedMarkets:
+    speakeasy-default-get-sampling-simplified-markets:
+      responses:
+        "200":
+          application/json: {}
+  getClobMarketInfo:
+    speakeasy-default-get-clob-market-info:
+      parameters:
+        path:
+          condition_id: "0xbd31dc8a20211944f6b70f31557f1001557b59905b7738480ca09bd4532f84af"
+      responses:
+        "200":
+          application/json: {"t": [{"t": "71321045679252212594626385532706912750332728571942532289631379312455583992563", "o": "Yes"}], "mos": 5, "mts": 0.01, "mbf": 0, "tbf": 0, "fd": {"r": 0.02, "e": 2, "to": true}}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  getMarketByToken:
+    speakeasy-default-get-market-by-token:
+      parameters:
+        path:
+          token_id: "<id>"
+      responses:
+        "200":
+          application/json: {"condition_id": "0xbd31dc8a20211944f6b70f31557f1001557b59905b7738480ca09bd4532f84af", "primary_token_id": "71321045679252212594626385532706912750332728571942532289631379312455583992563", "secondary_token_id": "52114319501245915516055106046884209969926127482827954674443846427813813222426"}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  getMarketsLiveActivity:
+    speakeasy-default-get-markets-live-activity:
+      requestBody:
+        application/json: ["0x1234...", "0x5678..."]
+      responses:
+        "200":
+          application/json: [{}]
+  getMarketLiveActivity:
+    speakeasy-default-get-market-live-activity:
+      parameters:
+        path:
+          condition_id: "<id>"
+      responses:
+        "200":
+          application/json: {}
+  getPricesHistory:
+    speakeasy-default-get-prices-history:
+      parameters:
+        query:
+          market: "<value>"
+      responses:
+        "200":
+          application/json: {}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  getBatchPricesHistory:
+    speakeasy-default-get-batch-prices-history:
+      requestBody:
+        application/json: {"markets": []}
+      responses:
+        "200":
+          application/json: {}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  createApiKey:
+    speakeasy-default-create-api-key:
+      responses:
+        "200":
+          application/json: {"apiKey": "f4f247b7-4ac7-ff29-a152-04fda0a8755a", "secret": "<value>", "passphrase": "<value>"}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  deleteApiKey:
+    speakeasy-default-delete-api-key:
+      responses:
+        "200":
+          application/json: "<value>"
+        "401":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  getApiKeys:
+    speakeasy-default-get-api-keys:
+      responses:
+        "200":
+          application/json: {"apiKeys": ["f4f247b7-4ac7-ff29-a152-04fda0a8755a", "a1b2c3d4-e5f6-7890-abcd-ef1234567890"]}
+        "401":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  deriveApiKey:
+    speakeasy-default-derive-api-key:
+      responses:
+        "200":
+          application/json: {"apiKey": "f4f247b7-4ac7-ff29-a152-04fda0a8755a", "secret": "<value>", "passphrase": "<value>"}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  getBalanceAllowance:
+    speakeasy-default-get-balance-allowance:
+      parameters:
+        query:
+          asset_type: "COLLATERAL"
+          token_id: "0xabc123def456..."
+          signature_type: 0
+      responses:
+        "200":
+          application/json: {"balance": "1000000000000000000", "allowances": {"0x1234567890123456789012345678901234567890": "500000000000000000", "0xabcdefabcdefabcdefabcdefabcdefabcdefabcd": "1000000000000000000"}}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+    invalid_asset_type:
+      parameters:
+        query:
+          asset_type: "COLLATERAL"
+          token_id: "0xabc123def456..."
+          signature_type: 0
+      responses:
+        "400":
+          application/json: {"error": "Invalid asset type"}
+        "500":
+          application/json: {"error": "Invalid asset type"}
+    invalid_signature_type:
+      parameters:
+        query:
+          asset_type: "COLLATERAL"
+          token_id: "0xabc123def456..."
+          signature_type: 0
+      responses:
+        "400":
+          application/json: {"error": "Invalid signature_type"}
+        "500":
+          application/json: {"error": "Invalid signature_type"}
+  updateBalanceAllowance:
+    speakeasy-default-update-balance-allowance:
+      parameters:
+        query:
+          asset_type: "COLLATERAL"
+          token_id: "0xabc123def456..."
+          signature_type: 0
+      responses:
+        "200":
+          application/json: {}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+    invalid_asset_type:
+      parameters:
+        query:
+          asset_type: "COLLATERAL"
+          token_id: "0xabc123def456..."
+          signature_type: 0
+      responses:
+        "400":
+          application/json: {"error": "Invalid asset type"}
+        "500":
+          application/json: {"error": "Invalid asset type"}
+    invalid_signature_type:
+      parameters:
+        query:
+          asset_type: "COLLATERAL"
+          token_id: "0xabc123def456..."
+          signature_type: 0
+      responses:
+        "400":
+          application/json: {"error": "Invalid signature_type"}
+        "500":
+          application/json: {"error": "Invalid signature_type"}
+  getUpdateBalanceAllowance:
+    speakeasy-default-get-update-balance-allowance:
+      parameters:
+        query:
+          asset_type: "COLLATERAL"
+          token_id: "0xabc123def456..."
+          signature_type: 0
+      responses:
+        "200":
+          application/json: {"balance": "1000000000000000000", "allowances": {"0x1234567890123456789012345678901234567890": "500000000000000000", "0xabcdefabcdefabcdefabcdefabcdefabcdefabcd": "1000000000000000000"}}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+    invalid_asset_type:
+      parameters:
+        query:
+          asset_type: "COLLATERAL"
+          token_id: "0xabc123def456..."
+          signature_type: 0
+      responses:
+        "400":
+          application/json: {"error": "Invalid asset type"}
+        "500":
+          application/json: {"error": "Invalid asset type"}
+    invalid_signature_type:
+      parameters:
+        query:
+          asset_type: "COLLATERAL"
+          token_id: "0xabc123def456..."
+          signature_type: 0
+      responses:
+        "400":
+          application/json: {"error": "Invalid signature_type"}
+        "500":
+          application/json: {"error": "Invalid signature_type"}
+  getClosedOnlyMode:
+    speakeasy-default-get-closed-only-mode:
+      responses:
+        "200":
+          application/json: {"closed_only": false}
+        "401":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  getBuilderApiKeys:
+    speakeasy-default-get-builder-api-keys:
+      responses:
+        "200":
+          application/json: ["<value 1>", "<value 2>"]
+        "401":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  createBuilderApiKey:
+    speakeasy-default-create-builder-api-key:
+      responses:
+        "200":
+          application/json: {"key": "5387d784-f716-4a39-b13f-b03dd6a19b73", "secret": "<value>", "passphrase": "<value>"}
+        "401":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  revokeBuilderApiKey:
+    speakeasy-default-revoke-builder-api-key:
+      responses:
+        "200":
+          application/json: "<value>"
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  getNotifications:
+    speakeasy-default-get-notifications:
+      parameters:
+        query:
+          signature_type: 2
+      responses:
+        "200":
+          application/json: [{"id": 537013, "type": 4, "payload": {}, "timestamp": 326150}]
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  dropNotifications:
+    speakeasy-default-drop-notifications:
+      parameters:
+        query:
+          ids: "1,2,3"
+      responses:
+        "200":
+          application/json: "<value>"
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  getEarningsForUserForDay:
+    speakeasy-default-get-earnings-for-user-for-day:
+      parameters:
+        query:
+          date: "2024-03-26"
+          maker_address: "0xFeA4cB3dD4ca7CefD3368653B7D6FF9BcDFca604"
+          sponsored: false
+      responses:
+        "200":
+          application/json: {"limit": 662204, "count": 439417, "next_cursor": "<value>", "data": []}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+    invalid_date:
+      parameters:
+        query:
+          date: "2024-03-26"
+          maker_address: "0xFeA4cB3dD4ca7CefD3368653B7D6FF9BcDFca604"
+          sponsored: false
+      responses:
+        "400":
+          application/json: {"error": "Invalid date (format: YYYY-MM-DD)"}
+        "500":
+          application/json: {"error": "Invalid date (format: YYYY-MM-DD)"}
+    invalid_signature_type:
+      parameters:
+        query:
+          date: "2024-03-26"
+          maker_address: "0xFeA4cB3dD4ca7CefD3368653B7D6FF9BcDFca604"
+          sponsored: false
+      responses:
+        "400":
+          application/json: {"error": "Invalid signature_type"}
+        "500":
+          application/json: {"error": "Invalid signature_type"}
+    invalid_maker_address:
+      parameters:
+        query:
+          date: "2024-03-26"
+          maker_address: "0xFeA4cB3dD4ca7CefD3368653B7D6FF9BcDFca604"
+          sponsored: false
+      responses:
+        "400":
+          application/json: {"error": "Invalid maker_address"}
+        "500":
+          application/json: {"error": "Invalid maker_address"}
+  getTotalEarningsForUserForDay:
+    speakeasy-default-get-total-earnings-for-user-for-day:
+      parameters:
+        query:
+          date: "2024-03-26"
+          maker_address: "0xFeA4cB3dD4ca7CefD3368653B7D6FF9BcDFca604"
+          sponsored: false
+      responses:
+        "200":
+          application/json: [{"date": "2024-03-26T22:03:52.705Z", "asset_address": "<value>", "maker_address": "<value>", "earnings": 7184, "asset_rate": 4876.1}]
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+    invalid_date:
+      parameters:
+        query:
+          date: "2024-03-26"
+          maker_address: "0xFeA4cB3dD4ca7CefD3368653B7D6FF9BcDFca604"
+          sponsored: false
+      responses:
+        "400":
+          application/json: {"error": "Invalid date (format: YYYY-MM-DD)"}
+        "500":
+          application/json: {"error": "Invalid date (format: YYYY-MM-DD)"}
+    invalid_signature_type:
+      parameters:
+        query:
+          date: "2024-03-26"
+          maker_address: "0xFeA4cB3dD4ca7CefD3368653B7D6FF9BcDFca604"
+          sponsored: false
+      responses:
+        "400":
+          application/json: {"error": "Invalid signature_type"}
+        "500":
+          application/json: {"error": "Invalid signature_type"}
+    invalid_maker_address:
+      parameters:
+        query:
+          date: "2024-03-26"
+          maker_address: "0xFeA4cB3dD4ca7CefD3368653B7D6FF9BcDFca604"
+          sponsored: false
+      responses:
+        "400":
+          application/json: {"error": "Invalid maker_address"}
+        "500":
+          application/json: {"error": "Invalid maker_address"}
+  getRewardPercentagesForUser:
+    speakeasy-default-get-reward-percentages-for-user:
+      parameters:
+        query:
+          maker_address: "0xFeA4cB3dD4ca7CefD3368653B7D6FF9BcDFca604"
+      responses:
+        "200":
+          application/json: {"key": 3925.71, "key1": 2157.4}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+    invalid_signature_type:
+      parameters:
+        query:
+          maker_address: "0xFeA4cB3dD4ca7CefD3368653B7D6FF9BcDFca604"
+      responses:
+        "400":
+          application/json: {"error": "Invalid signature_type"}
+        "500":
+          application/json: {"error": "Invalid signature_type"}
+    invalid_maker_address:
+      parameters:
+        query:
+          maker_address: "0xFeA4cB3dD4ca7CefD3368653B7D6FF9BcDFca604"
+      responses:
+        "400":
+          application/json: {"error": "Invalid maker_address"}
+        "500":
+          application/json: {"error": "Invalid maker_address"}
+  getUserEarningsAndMarketsConfig:
+    speakeasy-default-get-user-earnings-and-markets-config:
+      parameters:
+        query:
+          date: "2024-03-26"
+          maker_address: "0xFeA4cB3dD4ca7CefD3368653B7D6FF9BcDFca604"
+          sponsored: false
+          page_size: 100
+          favorite_markets: false
+          no_competition: false
+          only_mergeable: false
+          only_open_orders: false
+          only_open_positions: false
+      responses:
+        "200":
+          application/json: {"limit": 269777, "count": 220506, "next_cursor": "<value>", "data": []}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+    invalid_date:
+      parameters:
+        query:
+          date: "2024-03-26"
+          maker_address: "0xFeA4cB3dD4ca7CefD3368653B7D6FF9BcDFca604"
+          sponsored: false
+          page_size: 100
+          favorite_markets: false
+          no_competition: false
+          only_mergeable: false
+          only_open_orders: false
+          only_open_positions: false
+      responses:
+        "400":
+          application/json: {"error": "Invalid date (format: YYYY-MM-DD)"}
+        "500":
+          application/json: {"error": "Invalid date (format: YYYY-MM-DD)"}
+    invalid_signature_type:
+      parameters:
+        query:
+          date: "2024-03-26"
+          maker_address: "0xFeA4cB3dD4ca7CefD3368653B7D6FF9BcDFca604"
+          sponsored: false
+          page_size: 100
+          favorite_markets: false
+          no_competition: false
+          only_mergeable: false
+          only_open_orders: false
+          only_open_positions: false
+      responses:
+        "400":
+          application/json: {"error": "Invalid signature_type"}
+        "500":
+          application/json: {"error": "Invalid signature_type"}
+    favorite_requires_auth:
+      parameters:
+        query:
+          date: "2024-03-26"
+          maker_address: "0xFeA4cB3dD4ca7CefD3368653B7D6FF9BcDFca604"
+          sponsored: false
+          page_size: 100
+          favorite_markets: false
+          no_competition: false
+          only_mergeable: false
+          only_open_orders: false
+          only_open_positions: false
+      responses:
+        "400":
+          application/json: {"error": "favorite_markets query argument requires authentication"}
+        "500":
+          application/json: {"error": "favorite_markets query argument requires authentication"}
+  getCurrentRewards:
+    speakeasy-default-get-current-rewards:
+      parameters:
+        query:
+          sponsored: false
+      responses:
+        "200":
+          application/json: {"limit": 967915, "count": 590719, "next_cursor": "<value>", "data": []}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  getRawRewardsForMarket:
+    speakeasy-default-get-raw-rewards-for-market:
+      parameters:
+        path:
+          condition_id: "0xbd31dc8a20211944f6b70f31557f1001557b59905b7738480ca09bd4532f84af"
+        query:
+          sponsored: false
+      responses:
+        "200":
+          application/json: {"limit": 431034, "count": 14381, "next_cursor": "<value>", "data": [{"condition_id": "<id>", "question": "<value>", "tokens": []}]}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+    invalid_market:
+      parameters:
+        path:
+          condition_id: "0xbd31dc8a20211944f6b70f31557f1001557b59905b7738480ca09bd4532f84af"
+        query:
+          sponsored: false
+      responses:
+        "400":
+          application/json: {"error": "Invalid market"}
+        "500":
+          application/json: {"error": "Invalid market"}
+    invalid_cursor:
+      parameters:
+        path:
+          condition_id: "0xbd31dc8a20211944f6b70f31557f1001557b59905b7738480ca09bd4532f84af"
+        query:
+          sponsored: false
+      responses:
+        "400":
+          application/json: {"error": "Invalid next_cursor"}
+        "500":
+          application/json: {"error": "Invalid next_cursor"}
+  getMultiMarkets:
+    speakeasy-default-get-multi-markets:
+      parameters:
+        query:
+          page_size: 100
+      responses:
+        "200":
+          application/json: {"limit": 237167, "count": 279632, "next_cursor": "<value>", "data": []}
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+    invalid_order_by:
+      parameters:
+        query:
+          page_size: 100
+      responses:
+        "400":
+          application/json: {"error": "Invalid order_by"}
+        "500":
+          application/json: {"error": "Invalid order_by"}
+    invalid_position:
+      parameters:
+        query:
+          page_size: 100
+      responses:
+        "400":
+          application/json: {"error": "Invalid position"}
+        "500":
+          application/json: {"error": "Invalid position"}
+    invalid_cursor:
+      parameters:
+        query:
+          page_size: 100
+      responses:
+        "400":
+          application/json: {"error": "Invalid next_cursor"}
+        "500":
+          application/json: {"error": "Invalid next_cursor"}
+  getCurrentRebatedFees:
+    speakeasy-default-get-current-rebated-fees:
+      parameters:
+        query:
+          date: "2026-02-27"
+          maker_address: "0xFeA4cB3dD4ca7CefD3368653B7D6FF9BcDFca604"
+      responses:
+        "200":
+          application/json: [{"date": "2026-02-27", "condition_id": "0xbd31dc8a20211944f6b70f31557f1001557b59905b7738480ca09bd4532f84af", "asset_address": "0xC011a7E12a19f7B1f670d46F03B03f3342E82DFB", "maker_address": "0xFeA4cB3dD4ca7CefD3368653B7D6FF9BcDFca604", "rebated_fees_usdc": "0.237519"}]
+        "400":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+    invalid_date:
+      parameters:
+        query:
+          date: "2026-02-27"
+          maker_address: "0xFeA4cB3dD4ca7CefD3368653B7D6FF9BcDFca604"
+      responses:
+        "400":
+          application/json: {"error": "Invalid date"}
+        "500":
+          application/json: {"error": "Invalid date"}
+    invalid_maker_address:
+      parameters:
+        query:
+          date: "2026-02-27"
+          maker_address: "0xFeA4cB3dD4ca7CefD3368653B7D6FF9BcDFca604"
+      responses:
+        "400":
+          application/json: {"error": "Invalid maker_address"}
+        "500":
+          application/json: {"error": "Invalid maker_address"}
+examplesVersion: 1.0.2

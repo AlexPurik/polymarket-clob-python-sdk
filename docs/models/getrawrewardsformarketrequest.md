@@ -1,0 +1,10 @@
+# GetRawRewardsForMarketRequest
+
+
+## Fields
+
+| Field                                                                | Type                                                                 | Required                                                             | Description                                                          | Example                                                              |
+| -------------------------------------------------------------------- | -------------------------------------------------------------------- | -------------------------------------------------------------------- | -------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| `condition_id`                                                       | *str*                                                                | :heavy_check_mark:                                                   | The condition ID of the market                                       | 0xbd31dc8a20211944f6b70f31557f1001557b59905b7738480ca09bd4532f84af   |
+| `sponsored`                                                          | *Optional[bool]*                                                     | :heavy_minus_sign:                                                   | If true, folds sponsored daily rates into each config's rate_per_day |                                                                      |
+| `next_cursor`                                                        | *Optional[str]*                                                      | :heavy_minus_sign:                                                   | Pagination cursor from previous response                             |                                                                      |

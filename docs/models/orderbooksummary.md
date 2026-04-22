@@ -1,0 +1,17 @@
+# OrderBookSummary
+
+
+## Fields
+
+| Field                                                  | Type                                                   | Required                                               | Description                                            | Example                                                |
+| ------------------------------------------------------ | ------------------------------------------------------ | ------------------------------------------------------ | ------------------------------------------------------ | ------------------------------------------------------ |
+| `market`                                               | *str*                                                  | :heavy_check_mark:                                     | Market condition ID                                    | 0x1234567890123456789012345678901234567890             |
+| `asset_id`                                             | *str*                                                  | :heavy_check_mark:                                     | Token ID (asset ID)                                    | 0xabc123def456...                                      |
+| `timestamp`                                            | *str*                                                  | :heavy_check_mark:                                     | Timestamp of the order book snapshot                   | 1234567890                                             |
+| `hash`                                                 | *str*                                                  | :heavy_check_mark:                                     | Hash of the order book summary                         | a1b2c3d4e5f6...                                        |
+| `bids`                                                 | List[[models.OrderSummary](../models/ordersummary.md)] | :heavy_check_mark:                                     | List of bid orders (sorted by price descending)        |                                                        |
+| `asks`                                                 | List[[models.OrderSummary](../models/ordersummary.md)] | :heavy_check_mark:                                     | List of ask orders (sorted by price ascending)         |                                                        |
+| `min_order_size`                                       | *str*                                                  | :heavy_check_mark:                                     | Minimum order size                                     | 1                                                      |
+| `tick_size`                                            | *str*                                                  | :heavy_check_mark:                                     | Minimum price increment (tick size)                    | 0.01                                                   |
+| `neg_risk`                                             | *bool*                                                 | :heavy_check_mark:                                     | Whether negative risk is enabled for this market       | false                                                  |
+| `last_trade_price`                                     | *str*                                                  | :heavy_check_mark:                                     | Last trade price                                       | 0.45                                                   |

@@ -1,0 +1,19 @@
+workflowVersion: 1.0.0
+speakeasyVersion: latest
+sources:
+    Polymarket CLOB API:
+        inputs:
+            - location: https://docs.polymarket.com/api-spec/clob-openapi.yaml
+        output: .speakeasy/out.openapi.yaml
+        registry:
+            location: registry.speakeasyapi.dev/purevenue/my-workspace/polymarket-clob-api
+targets:
+    polymarket-clob:
+        target: python
+        source: Polymarket CLOB API
+        codeSamples:
+            registry:
+                location: registry.speakeasyapi.dev/purevenue/my-workspace/polymarket-clob-api-python-code-samples
+            labelOverride:
+                fixedValue: Python (SDK)
+            blocking: false

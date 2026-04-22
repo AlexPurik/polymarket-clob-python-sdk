@@ -1,0 +1,17 @@
+# RewardsConfig
+
+Rewards configuration for a market
+
+
+## Fields
+
+| Field                                                                        | Type                                                                         | Required                                                                     | Description                                                                  |
+| ---------------------------------------------------------------------------- | ---------------------------------------------------------------------------- | ---------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| `id`                                                                         | *Optional[int]*                                                              | :heavy_minus_sign:                                                           | Rewards config ID                                                            |
+| `asset_address`                                                              | *str*                                                                        | :heavy_check_mark:                                                           | Address of the reward asset                                                  |
+| `start_date`                                                                 | [datetime](https://docs.python.org/3/library/datetime.html#datetime-objects) | :heavy_check_mark:                                                           | Start date of the rewards period                                             |
+| `end_date`                                                                   | [datetime](https://docs.python.org/3/library/datetime.html#datetime-objects) | :heavy_minus_sign:                                                           | End date of the rewards period                                               |
+| `rate_per_day`                                                               | *float*                                                                      | :heavy_check_mark:                                                           | Daily reward rate                                                            |
+| `total_rewards`                                                              | *Optional[float]*                                                            | :heavy_minus_sign:                                                           | Total rewards amount                                                         |
+| `remaining_reward_amount`                                                    | *Optional[float]*                                                            | :heavy_minus_sign:                                                           | Remaining reward amount                                                      |
+| `total_days`                                                                 | *Optional[int]*                                                              | :heavy_minus_sign:                                                           | Total number of days in the rewards period                                   |

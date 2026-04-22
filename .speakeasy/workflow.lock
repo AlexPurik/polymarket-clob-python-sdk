@@ -1,0 +1,37 @@
+speakeasyVersion: 1.761.9
+sources:
+    Polymarket CLOB API:
+        sourceNamespace: polymarket-clob-api
+        sourceRevisionDigest: sha256:c4d28586202dfdc09a42a6d2eae641d294cfb4c2b476b01b3bbb2ecad4ce8269
+        sourceBlobDigest: sha256:528dcdb32d5374fee4dc3d3c9a0e42895f339b08a63f64324b557c7c6937cb30
+        tags:
+            - latest
+            - 1.0.0
+targets:
+    polymarket-clob:
+        source: Polymarket CLOB API
+        sourceNamespace: polymarket-clob-api
+        sourceRevisionDigest: sha256:c4d28586202dfdc09a42a6d2eae641d294cfb4c2b476b01b3bbb2ecad4ce8269
+        sourceBlobDigest: sha256:528dcdb32d5374fee4dc3d3c9a0e42895f339b08a63f64324b557c7c6937cb30
+        codeSamplesNamespace: polymarket-clob-api-python-code-samples
+        codeSamplesRevisionDigest: sha256:b693a881a492bc1c875bf32e42f6cc288b0864012199a3de161a8251aa05862e
+workflow:
+    workflowVersion: 1.0.0
+    speakeasyVersion: latest
+    sources:
+        Polymarket CLOB API:
+            inputs:
+                - location: https://docs.polymarket.com/api-spec/clob-openapi.yaml
+            output: .speakeasy/out.openapi.yaml
+            registry:
+                location: registry.speakeasyapi.dev/purevenue/my-workspace/polymarket-clob-api
+    targets:
+        polymarket-clob:
+            target: python
+            source: Polymarket CLOB API
+            codeSamples:
+                registry:
+                    location: registry.speakeasyapi.dev/purevenue/my-workspace/polymarket-clob-api-python-code-samples
+                labelOverride:
+                    fixedValue: Python (SDK)
+                blocking: false

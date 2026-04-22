@@ -1,0 +1,9 @@
+# CancelOrdersResponse
+
+
+## Fields
+
+| Field                                                                                   | Type                                                                                    | Required                                                                                | Description                                                                             | Example                                                                                 |
+| --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| `canceled`                                                                              | List[*str*]                                                                             | :heavy_check_mark:                                                                      | Array of order IDs that were successfully canceled                                      | [<br/>"0xabcdef1234567890abcdef1234567890abcdef12"<br/>]                                |
+| `not_canceled`                                                                          | Dict[str, *str*]                                                                        | :heavy_check_mark:                                                                      | Map of order IDs that could not be canceled with error messages                         | {<br/>"0xabcdef1234567890abcdef1234567890abcdef12": "Order not found or already canceled"<br/>} |

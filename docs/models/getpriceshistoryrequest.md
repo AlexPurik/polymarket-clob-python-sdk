@@ -1,0 +1,12 @@
+# GetPricesHistoryRequest
+
+
+## Fields
+
+| Field                                                                              | Type                                                                               | Required                                                                           | Description                                                                        |
+| ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| `market`                                                                           | *str*                                                                              | :heavy_check_mark:                                                                 | The market (asset id) to query.                                                    |
+| `start_ts`                                                                         | *Optional[float]*                                                                  | :heavy_minus_sign:                                                                 | Filter by items after this unix timestamp.                                         |
+| `end_ts`                                                                           | *Optional[float]*                                                                  | :heavy_minus_sign:                                                                 | Filter by items before this unix timestamp.                                        |
+| `interval`                                                                         | [Optional[models.GetPricesHistoryInterval]](../models/getpriceshistoryinterval.md) | :heavy_minus_sign:                                                                 | Time interval for data aggregation.                                                |
+| `fidelity`                                                                         | *Optional[int]*                                                                    | :heavy_minus_sign:                                                                 | Accuracy of the data expressed in minutes. Default is 1 minute.                    |

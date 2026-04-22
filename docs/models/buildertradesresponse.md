@@ -1,0 +1,13 @@
+# BuilderTradesResponse
+
+Paginated builder trades response
+
+
+## Fields
+
+| Field                                                                        | Type                                                                         | Required                                                                     | Description                                                                  | Example                                                                      |
+| ---------------------------------------------------------------------------- | ---------------------------------------------------------------------------- | ---------------------------------------------------------------------------- | ---------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| `limit`                                                                      | *int*                                                                        | :heavy_check_mark:                                                           | Maximum number of items per page                                             | 300                                                                          |
+| `next_cursor`                                                                | *str*                                                                        | :heavy_check_mark:                                                           | Cursor for next page (base64 encoded offset). "LTE=" indicates no more pages | MzAw                                                                         |
+| `count`                                                                      | *int*                                                                        | :heavy_check_mark:                                                           | Number of items in current response                                          | 2                                                                            |
+| `data`                                                                       | List[[models.BuilderTrade](../models/buildertrade.md)]                       | :heavy_check_mark:                                                           | Array of builder trades                                                      |                                                                              |

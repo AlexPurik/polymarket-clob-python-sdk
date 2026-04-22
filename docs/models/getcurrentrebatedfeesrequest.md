@@ -1,0 +1,9 @@
+# GetCurrentRebatedFeesRequest
+
+
+## Fields
+
+| Field                                                                        | Type                                                                         | Required                                                                     | Description                                                                  | Example                                                                      |
+| ---------------------------------------------------------------------------- | ---------------------------------------------------------------------------- | ---------------------------------------------------------------------------- | ---------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| `date_`                                                                      | [datetime](https://docs.python.org/3/library/datetime.html#datetime-objects) | :heavy_check_mark:                                                           | Date in YYYY-MM-DD format                                                    | 2026-02-27                                                                   |
+| `maker_address`                                                              | *str*                                                                        | :heavy_check_mark:                                                           | Ethereum address of the maker                                                | 0xFeA4cB3dD4ca7CefD3368653B7D6FF9BcDFca604                                   |
